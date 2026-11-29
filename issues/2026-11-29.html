@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年11月29日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026333</span><span>2026年11月29日 · 星期日</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">G2i 拆解 AI 训练数据市场 · Nikunj 曝光「转售算力冒充 ARR」· Thariq：模型该像 RPG 属性表一样打分</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>AI 的「水电气」：训练数据市场悄悄变成一门 1 亿美元生意，同时 Nikunj 警告 AI 公司的收入正在变「水」</h1>
+      <p>本期播客是一档很少见的「产业底层」对话：G2I CEO Gabe Greenberg 把 AI 训练数据市场的门后数字全摊开了——他去年交付 1500 万单位数据、今年冲到约 1 亿，且「没有 VC 背书、公司盈利」，只卖给 5-6 家前沿实验室；数据采购占实验室算力预算的比例正从 2-3% 涨到 4-6%（他直言「认真算可以论证到 50%」，因为更好的数据意味着浪费更少算力），而实验室在 post-training 上花的 FLOPs 有时已超过 pre-training。人力结构也变了：2023-24 年还是 6000 名中级工程师做零工，现在是 staff 级工程师做「taste work」；连 SWE-bench 这种统治行业一年多的顶级基准，在他眼里「本质是个本科生项目」。</p>
+          <p>另一条暗线是「收入质量」：FPV Ventures 的 Nikunj 连续两条推文戳破硅谷新趋势——热startup 把 GMV 式低毛利收入、负毛利的推理调用、甚至「纯转售算力」全部塞进光鲜的「年化 ARR」里；他自嘲「如果我是财经记者，这是我问热公司收入数字时排第一的问题，问完我就失业了」。与之呼应的是 Box CEO Aaron Levie 的「扩散挑战」判断：大多数人会停在最初被 AI 惊艳的使用场景，不愿再往下一层走（agent 架构、数据管道、MCP、安全、流程重设计），所以「帮别人把这件事做出来」的服务公司 / FDE 市场现在窗口最大。</p>
+          <p>观点侧一条值得展开：OpenAI 的 Thariq（前 Anthropic Claude Code 核心）说「模型应该像 RPG 属性表而不是排行榜那样打分」——他用同一个画图任务对比 Claude 和 Codex：Claude 更有创意、有耐力（会多思考问题），Codex 更忠实于意图（wisdom/alignment），两条推文还顺带喊话「这也该是一场 evals 的动员」。Vercel CEO Rauch 则把「突破日」常态化：「Everyday is breakthrough day」。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>Latent Space：Gabe Greenberg（G2i）拆解 AI 训练数据市场的门后生意</h2>
+      <div class="meta-line">Latent Space · Gabe Greenberg（G2i CEO，前 React Miami / AIE Miami 组织者）· 2026年11月27日 · 录于 AIE Code Summit</div>
+      <p>G2I 的主业是给前沿实验室供应「人类数据 + computer use」基础设施：去年 1500 万单位、今年约 1 亿，零 VC、盈利，客户只有 5-6 家实验室。他给出的市场细节相当炸：实验室买数据没有 RFP 流程，「一个研究员 60 秒就能花掉 1000 万美元」；一年半前实验室要的是「量 + 正确性」，现在要的是「行为与品味」和伙伴关系；off-the-shelf 数据是主流交易模式——你把它同时卖给 4 家实验室，价格反而更低。他提醒这门生意的暗面：500 人的项目意味着漏斗里 6000 人，朝鲜劳工、供应链断裂、训练材料泄露、同一批人同时给竞对干活都发生过，「出过事的供应商也未必出局，因为替代者太少」。</p>
+          <p>关于「数据 scaling law」，他的口径是：数据支出占实验室算力预算的比例正从 2-3% 爬到 4-6%；post-training 已成厚层，有时 FLOPs 超过 pre-training，而实验室「让算力闲置就是烧钱」，所以拼命囤数据。商业副产品也来了：快死的创业公司（Slack、邮件、跨 GitHub/Linear 的连贯项目数据）成了 computer use 训练原料，四个月前「什么都能卖」，现在门槛是「几个 TB + 10 人以上」。他看好明年热区：机器人、3D 世界模型/CAD/机械工程、芯片设计（含模拟芯片）、法律金融、computer use；并说他正在投一个「把推理成本砍 50%、数据损失只 1%」的架构挑战项目。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=lCtMq8jegvo">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thariq Shihipar</span>
+              <span class="voice-handle">@trq212 · OpenAI（前 Anthropic Claude Code）</span>
+              
+            </div>
+            <p class="voice-quote">模型应该像 RPG 属性表一样被打分，而不是像排行榜。例：我让 Claude（左）和 Codex（右）为这条推文生图——Claude 的更好、更会思考问题（+创造力、+耐力），但 Codex 更贴合我想要的意图（+智慧、+对齐）。这也是对 evals 的呼吁：别再只比总分了。 <a class="read-more" href="https://x.com/trq212/status/2126386932989210714" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@nikunj · Partner @FPV Ventures</span>
+              
+            </div>
+            <p class="voice-quote">硅谷眼下没人愿意谈论的最大悲剧：一些 startup 在「转售」算力还把它叫作收入——不是推理，是直接把算力卖给别家公司，而他们的主业根本不是卖算力。在「年化 run rate」被当故事讲、被 mark up 的时代，收入口径越来越有创意：先是 GMV 式低毛利收入，再到负毛利推理，现在直接转售算力，全部塞进体面的「ARR」。天真的投资人照单全收（能过 IC），种子投资人庆祝自己的 markup——但没有一种会以好结局收场。（另一条：如果我是给热startup报收入数字的记者，「真实推理收入占比」是我问的第一个问题，然后我大概会失业 😂） <a class="read-more" href="https://x.com/nikunj/status/2126326428522442812" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · CEO @Box</span>
+              
+            </div>
+            <p class="voice-quote">这就是 agent 扩散的挑战与机会，一句话讲完：大多数人会卡在最初让他们「哇」的那批用例上，缺乏动力走向下一个解锁更大生产力层级的事情；大批组织会在 agent 完全接管后台工作之前就被「AI 收益」满足。原因很简单——落地 agent 架构的技术复杂度：UX 简化了很多，但系统工作、数据管道、MCP、安全一大堆；做完这些还得整体重设计流程。所以越早把这件事想清楚的机构越大受益；也正因为大多数公司自己搞不定，现在存在巨大的服务公司与 FDE（前线部署工程师）机会。 <a class="read-more" href="https://x.com/levie/status/2126389098227376238" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Ryo Lu</span>
+              <span class="voice-handle">@ryolu_ · 设计师/创始人（设计过 Cursor、Notion、Stripe）</span>
+              
+            </div>
+            <p class="voice-quote">「这场竞赛并非不可避免。」去年模型还没那么强，我亲自打磨每个细节，工具帮忙、我来掌舵；现在角色反转——我们描述、然后看着成品回来，越来越多时候我们只是在看。递归自我改进是终点：智能建造更多智能，直到我们不再理解正在发生什么。但竞赛由一个个决定组成：有人批准预算，有人决定下一个模型帮助建造下下个。庄子说「大知闲闲，小知闲闲」——我搬去台北就是为了让速度下来，在茶馆、小馆子里过「无用的木头」般的生活。「我们三十年前克隆了一只羊，到今天仍不克隆人。」概率能帮你想风险，但不能替所有人决定值得冒什么险。我想要我们造的东西，对必须与它共处的人负责。 <a class="read-more" href="https://x.com/ryolu_/status/2126382660780167304" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · CEO @Every</span>
+              
+            </div>
+            <p class="voice-quote">如果你和我一样，看到 AI 能力在曲线上指数增长时感到敬畏、恐惧和不安——我写了一篇讲清楚：为什么指数曲线在实验室内部是有效的能力度量，但拿它去预测人类工作的未来就是胡说。（附长文链接） <a class="read-more" href="https://x.com/danshipper/status/2126397711033438535" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@rauchg · CEO @Vercel</span>
+              
+            </div>
+            <p class="voice-quote">每一天都是突破日（Everyday is breakthrough day）。我最喜欢让 agent 去探索、描述一个它从未见过的模拟宇宙。 <a class="read-more" href="https://x.com/rauchg/status/2126416639344472142" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Matt Turck</span>
+              <span class="voice-handle">@mattturck · VC @FirstMark Capital · MAD Podcast 主持</span>
+              
+            </div>
+            <p class="voice-quote">为什么 agent 会加速经济，其实一目了然。感恩节没有 agent：饭困、刷 Netflix、有点工作、太累。感恩节有 agent：加上这些，再给一批电工发邮件谈拖了很久的家装，再搞定黑五购物……乘以数百万人同时这样做，经济影响是巨大的。 <a class="read-more" href="https://x.com/mattturck/status/2126477464947892367" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 10 位建造者 · 22 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 10 位建造者，22 条 X 动态，1 期播客，0 篇博客；数据截止 2026-11-28 06:27 UTC<br>
+      生成于 2026-11-29T02:00:00.000Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>

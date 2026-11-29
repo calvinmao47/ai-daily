@@ -1,87 +1,81 @@
 {
   "issue": {
-    "vol": "2026332",
-    "date": "2026年11月28日",
-    "weekday": "星期六",
-    "dateISO": "2026-11-28",
-    "tagline": "Altman 致谢 Navier-Stokes「第一信徒」 · Gemini 4 全系登陆 Replit · GPT-6.2 补偿 reset 上线"
+    "vol": "2026333",
+    "date": "2026年11月29日",
+    "weekday": "星期日",
+    "dateISO": "2026-11-29",
+    "tagline": "G2i 拆解 AI 训练数据市场 · Nikunj 曝光「转售算力冒充 ARR」· Thariq：模型该像 RPG 属性表一样打分"
   },
   "lead": {
     "kicker": "今日主线",
-    "title": "感恩节周末，Altman 复盘「千禧年大奖题」背后的信念文化",
+    "title": "AI 的「水电气」：训练数据市场悄悄变成一门 1 亿美元生意，同时 Nikunj 警告 AI 公司的收入正在变「水」",
     "paras": [
-      "今天是美国感恩节周末，不少建造者进入了「感恩模式」，但仍有一条值得展开的暗线：Sam Altman 特意点名「Ven 是最早相信 OpenAI 当时已有的模型就能解千禧年大奖题的人之一」。这件事要追溯到 9 月 8 日：OpenAI 宣布约 1 万个 agent 用 88 小时给出 Navier-Stokes 方程（千禧年七大难题之一、百万美元奖金池）奇异性证明，并用 Lean 完成形式化验证，过程中消耗约 1300 亿输出 token，还牵扯出与 NYU 教授及 Anthropic 研究者「并发工作」的争议。Altman 这条感恩节推文，实际是在数学震撼之后重述团队的信念文化——「聪明 + 把信心放对位置、敢在别人认为不可能的地方继续推」是稀缺品质。",
-      "产品侧三条：Google Gemini 4 家族（Argon/Carbon/Hydrogen/Neon，近两个月内相继 GA）已可在 Replit 使用，Replit CEO Amjad 亲自点赞；OpenAI 针对 GPT-6.2 计费 bug 承诺的 banked reset 补偿正式上线，Codex 团队 Thibault 一条推文确认；Codex 团队的 Nan Yu 则说，语音聊天、发图、给指令换回一个网站「现在全是 chat」——ChatGPT 的单一会话界面正在把多种模态收编。服务行业侧，Box CEO Aaron Levie 认为 agent 给交付能力带来 10 倍乘数，广告、IT 转型、管理咨询、金融等服务公司正处于重构窗口。"
+      "本期播客是一档很少见的「产业底层」对话：G2I CEO Gabe Greenberg 把 AI 训练数据市场的门后数字全摊开了——他去年交付 1500 万单位数据、今年冲到约 1 亿，且「没有 VC 背书、公司盈利」，只卖给 5-6 家前沿实验室；数据采购占实验室算力预算的比例正从 2-3% 涨到 4-6%（他直言「认真算可以论证到 50%」，因为更好的数据意味着浪费更少算力），而实验室在 post-training 上花的 FLOPs 有时已超过 pre-training。人力结构也变了：2023-24 年还是 6000 名中级工程师做零工，现在是 staff 级工程师做「taste work」；连 SWE-bench 这种统治行业一年多的顶级基准，在他眼里「本质是个本科生项目」。",
+      "另一条暗线是「收入质量」：FPV Ventures 的 Nikunj 连续两条推文戳破硅谷新趋势——热startup 把 GMV 式低毛利收入、负毛利的推理调用、甚至「纯转售算力」全部塞进光鲜的「年化 ARR」里；他自嘲「如果我是财经记者，这是我问热公司收入数字时排第一的问题，问完我就失业了」。与之呼应的是 Box CEO Aaron Levie 的「扩散挑战」判断：大多数人会停在最初被 AI 惊艳的使用场景，不愿再往下一层走（agent 架构、数据管道、MCP、安全、流程重设计），所以「帮别人把这件事做出来」的服务公司 / FDE 市场现在窗口最大。",
+      "观点侧一条值得展开：OpenAI 的 Thariq（前 Anthropic Claude Code 核心）说「模型应该像 RPG 属性表而不是排行榜那样打分」——他用同一个画图任务对比 Claude 和 Codex：Claude 更有创意、有耐力（会多思考问题），Codex 更忠实于意图（wisdom/alignment），两条推文还顺带喊话「这也该是一场 evals 的动员」。Vercel CEO Rauch 则把「突破日」常态化：「Everyday is breakthrough day」。"
     ]
   },
   "podcast": {
     "label": "本期播客",
-    "title": "Latent Space：Thariq Shihipar（OpenAI）谈「软件工厂」之后是「软件文艺复兴」",
-    "meta": "Latent Space · Thariq Shihipar（OpenAI，前 Anthropic Claude Code 核心团队）· 2026年11月26日 · 录于 AI Engineer (AIE) Code Summit 闭幕",
+    "title": "Latent Space：Gabe Greenberg（G2i）拆解 AI 训练数据市场的门后生意",
+    "meta": "Latent Space · Gabe Greenberg（G2i CEO，前 React Miami / AIE Miami 组织者）· 2026年11月27日 · 录于 AIE Code Summit",
     "paras": [
-      "Thariq（刚宣布加入 OpenAI，传闻任务之一是「重新发明 Codex」）在 AIE 做闭幕演讲「Revolution vs Renaissance」：AI 既是工业革命也是文艺复兴——2026 是「软件工厂」之年，工业化带来更便宜的软件，下一阶段是用这份便宜做个人化、高品质作品的文艺复兴。他认为大量「AI slop」的根源是人在构建过程中根本没亲自使用和测试，所以他做了 /slash human「human folder」：spec 本身就是可运行代码，高注释密度、禁止单字符变量名，让你边用边迭代。他正在做一款《文明》式卡牌游戏 Frontier Lab，让 Claude 跑了数千局模拟后发现「经济胜利」永远是必胜策略、而模型很不擅长修平衡——他把它当成一个 eval：模型是否理解跨越数千回合的系统？",
-      "模型观上他不是「永久底层」信徒：$200 订阅还没触顶，真正卡他的是「和模型协作的方式」；他正在试 decision models（TypeSafe 称之为 System 1 models），认为现有 harness 远没有用好它们。对 RSI，他的判断是 AI 研究会变成「知识工作」——做决策、分配算力资源、说服人；最重要的形式是模型优化自己的预训练/后训练，但「今天的模型还做不到自己发明出投机解码这种东西」。花絮：主持人调侃他是「失业的职业魔兽世界玩家」——不少 RL/预训练研究员出身于 WoW 公会，游戏是「成就感的假肢」。"
+      "G2I 的主业是给前沿实验室供应「人类数据 + computer use」基础设施：去年 1500 万单位、今年约 1 亿，零 VC、盈利，客户只有 5-6 家实验室。他给出的市场细节相当炸：实验室买数据没有 RFP 流程，「一个研究员 60 秒就能花掉 1000 万美元」；一年半前实验室要的是「量 + 正确性」，现在要的是「行为与品味」和伙伴关系；off-the-shelf 数据是主流交易模式——你把它同时卖给 4 家实验室，价格反而更低。他提醒这门生意的暗面：500 人的项目意味着漏斗里 6000 人，朝鲜劳工、供应链断裂、训练材料泄露、同一批人同时给竞对干活都发生过，「出过事的供应商也未必出局，因为替代者太少」。",
+      "关于「数据 scaling law」，他的口径是：数据支出占实验室算力预算的比例正从 2-3% 爬到 4-6%；post-training 已成厚层，有时 FLOPs 超过 pre-training，而实验室「让算力闲置就是烧钱」，所以拼命囤数据。商业副产品也来了：快死的创业公司（Slack、邮件、跨 GitHub/Linear 的连贯项目数据）成了 computer use 训练原料，四个月前「什么都能卖」，现在门槛是「几个 TB + 10 人以上」。他看好明年热区：机器人、3D 世界模型/CAD/机械工程、芯片设计（含模拟芯片）、法律金融、computer use；并说他正在投一个「把推理成本砍 50%、数据损失只 1%」的架构挑战项目。"
     ],
-    "url": "https://www.youtube.com/watch?v=Qe9d9dWyED0"
+    "url": "https://www.youtube.com/watch?v=lCtMq8jegvo"
   },
   "voices": {
     "label": "建造者观点",
     "items": [
       {
-        "name": "Sam Altman",
-        "org": "CEO @OpenAI",
-        "handle": "sama",
-        "text": "Ven 是最早相信我们可以用当时已有的模型去解千禧年大奖题的人之一。聪明的人很多，但「聪明 + 把信心放在正确的位置 + 在别人认为不可能的地方继续推的勇气」是一种很有价值且相当稀少的组合。我很感恩 OpenAI 有很多人具备这种组合。（背景：9 月 8 日 OpenAI 宣布内部模型 88 小时给出 Navier-Stokes 千禧年大奖题证明并完成 Lean 验证）",
-        "url": "https://x.com/sama/status/2125990371897557278"
-      },
-      {
-        "name": "Amjad Masad",
-        "org": "CEO @Replit",
-        "handle": "amasad",
-        "text": "Google 这次把 Gemini 4 做得相当能打。直接上 Replit 试就行！（Gemini 4 家族近两个月内 Argon/Carbon/Hydrogen/Neon 相继 GA，Neon 定位编码与 agent 任务，API 定价输入 $3/百万 token、输出 $15/百万）",
-        "url": "https://x.com/amasad/status/2126018746884243652"
-      },
-      {
-        "name": "Nan Yu",
-        "org": "Codex @OpenAI · 前 @Linear",
-        "handle": "thenanyu",
-        "text": "各位……语音聊天就是 chat。往聊天里发图就是 chat。给一条指令、换回一个网站，也是 chat。这些你现在在 ChatGPT 里全都做得了。",
-        "url": "https://x.com/thenanyu/status/2126036677642928363"
-      },
-      {
-        "name": "Aaron Levie",
-        "org": "CEO @Box",
-        "handle": "levie",
-        "text": "现在有一个巨大窗口：从零建一家 agent 为中心的服务公司，或把现有公司改造过来。领域专长比以往更重要——没有深度理解就榨不出 agent 的价值；但交付能力有了 10 倍乘数：让客户更满意、赢得更多客户、够到以前不在 TAM 里的小客户、做出原本不可想象的交付。这会发生在广告、IT 转型、管理咨询、金融这些产出长期被人力速度锁死的行业。在位者不算出局（客户信任是资产），但必须动得快。",
-        "url": "https://x.com/levie/status/2125983542475894821"
-      },
-      {
-        "name": "Zara Zhang",
-        "org": "Builder · 一年 8 万粉",
-        "handle": "zarazhangrui",
-        "text": "从 LinkedIn 转投 X 的 12 条建议：LinkedIn 是舞台、X 是派对——先找到你的观众、听他们在聊什么，没搞懂之前别开口；X 上够不到高管，得先有大众关注再被对的人看到；发得比你以为的多（我 6 个月里每天 3 条，一半是回应/回复）；先修你的时间线（follow 你领域的大佬和他们关注的人）；写得像给朋友发短信，完美得像 AI 的腔调反而劝退；发那些「对你太显然」的东西；露脸出镜、没到 1000 粉前先别卖货——「人们关注的是人，不是公司」。",
-        "url": "https://x.com/zarazhangrui/status/2126055939749118294"
+        "name": "Thariq Shihipar",
+        "org": "OpenAI（前 Anthropic Claude Code）",
+        "handle": "trq212",
+        "text": "模型应该像 RPG 属性表一样被打分，而不是像排行榜。例：我让 Claude（左）和 Codex（右）为这条推文生图——Claude 的更好、更会思考问题（+创造力、+耐力），但 Codex 更贴合我想要的意图（+智慧、+对齐）。这也是对 evals 的呼吁：别再只比总分了。",
+        "url": "https://x.com/trq212/status/2126386932989210714"
       },
       {
         "name": "Nikunj Kothari",
         "org": "Partner @FPV Ventures",
         "handle": "nikunj",
-        "text": "去年感恩节我还有点担心自己忘了给过去一年相处很多的伙伴发消息——就在那时，Claude 发现 iMessage 和 WhatsApp 在你电脑上就是本地数据库。事情一步步发酵，变成了一个意外实用的项目：本地脚本（不用 AI、纯本地运行），自动给「你花时间最多的那些人」发感谢信息。祝大家感恩节愉快 🦃",
-        "url": "https://x.com/nikunj/status/2126133563292803100"
+        "text": "硅谷眼下没人愿意谈论的最大悲剧：一些 startup 在「转售」算力还把它叫作收入——不是推理，是直接把算力卖给别家公司，而他们的主业根本不是卖算力。在「年化 run rate」被当故事讲、被 mark up 的时代，收入口径越来越有创意：先是 GMV 式低毛利收入，再到负毛利推理，现在直接转售算力，全部塞进体面的「ARR」。天真的投资人照单全收（能过 IC），种子投资人庆祝自己的 markup——但没有一种会以好结局收场。（另一条：如果我是给热startup报收入数字的记者，「真实推理收入占比」是我问的第一个问题，然后我大概会失业 😂）",
+        "url": "https://x.com/nikunj/status/2126326428522442812"
       },
       {
-        "name": "Thibault Sottiaux",
-        "org": "Codex & ChatGPT @OpenAI",
-        "handle": "thsottiaux",
-        "text": "Banked reset 已上线。（即昨天为 GPT-6.2 计费 bug 道歉、承诺给 Go/Plus/Pro/Business 全员一次免费用量重置的补偿，现已兑现）",
-        "url": "https://x.com/thsottiaux/status/2125853628250599730"
+        "name": "Aaron Levie",
+        "org": "CEO @Box",
+        "handle": "levie",
+        "text": "这就是 agent 扩散的挑战与机会，一句话讲完：大多数人会卡在最初让他们「哇」的那批用例上，缺乏动力走向下一个解锁更大生产力层级的事情；大批组织会在 agent 完全接管后台工作之前就被「AI 收益」满足。原因很简单——落地 agent 架构的技术复杂度：UX 简化了很多，但系统工作、数据管道、MCP、安全一大堆；做完这些还得整体重设计流程。所以越早把这件事想清楚的机构越大受益；也正因为大多数公司自己搞不定，现在存在巨大的服务公司与 FDE（前线部署工程师）机会。",
+        "url": "https://x.com/levie/status/2126389098227376238"
       },
       {
-        "name": "Swyx",
-        "org": "AI 产品人 · Latent Space",
-        "handle": "swyx",
-        "text": "我认为 agentic payments 是 2028 年最分裂、也最必须做对的主题之一。没有真正的中间态：要么趁早进场，要么基本可以宣布它永远不会发生。",
-        "url": "https://x.com/swyx/status/2126106139582677088"
+        "name": "Ryo Lu",
+        "org": "设计师/创始人（设计过 Cursor、Notion、Stripe）",
+        "handle": "ryolu_",
+        "text": "「这场竞赛并非不可避免。」去年模型还没那么强，我亲自打磨每个细节，工具帮忙、我来掌舵；现在角色反转——我们描述、然后看着成品回来，越来越多时候我们只是在看。递归自我改进是终点：智能建造更多智能，直到我们不再理解正在发生什么。但竞赛由一个个决定组成：有人批准预算，有人决定下一个模型帮助建造下下个。庄子说「大知闲闲，小知闲闲」——我搬去台北就是为了让速度下来，在茶馆、小馆子里过「无用的木头」般的生活。「我们三十年前克隆了一只羊，到今天仍不克隆人。」概率能帮你想风险，但不能替所有人决定值得冒什么险。我想要我们造的东西，对必须与它共处的人负责。",
+        "url": "https://x.com/ryolu_/status/2126382660780167304"
+      },
+      {
+        "name": "Dan Shipper",
+        "org": "CEO @Every",
+        "handle": "danshipper",
+        "text": "如果你和我一样，看到 AI 能力在曲线上指数增长时感到敬畏、恐惧和不安——我写了一篇讲清楚：为什么指数曲线在实验室内部是有效的能力度量，但拿它去预测人类工作的未来就是胡说。（附长文链接）",
+        "url": "https://x.com/danshipper/status/2126397711033438535"
+      },
+      {
+        "name": "Guillermo Rauch",
+        "org": "CEO @Vercel",
+        "handle": "rauchg",
+        "text": "每一天都是突破日（Everyday is breakthrough day）。我最喜欢让 agent 去探索、描述一个它从未见过的模拟宇宙。",
+        "url": "https://x.com/rauchg/status/2126416639344472142"
+      },
+      {
+        "name": "Matt Turck",
+        "org": "VC @FirstMark Capital · MAD Podcast 主持",
+        "handle": "mattturck",
+        "text": "为什么 agent 会加速经济，其实一目了然。感恩节没有 agent：饭困、刷 Netflix、有点工作、太累。感恩节有 agent：加上这些，再给一批电工发邮件谈拖了很久的家装，再搞定黑五购物……乘以数百万人同时这样做，经济影响是巨大的。",
+        "url": "https://x.com/mattturck/status/2126477464947892367"
       }
     ]
   },
@@ -90,8 +84,8 @@
     "items": []
   },
   "colophon": {
-    "source": "follow-builders feed · 12 位建造者 · 18 条 X 动态 · 1 期播客 · 0 篇博客",
-    "coverage": "覆盖 12 位建造者，18 条 X 动态，1 期播客，0 篇博客；数据截止 2026-11-27 06:30 UTC",
-    "generatedAt": "2026-11-28T02:00:00.000Z"
+    "source": "follow-builders feed · 10 位建造者 · 22 条 X 动态 · 1 期播客 · 0 篇博客",
+    "coverage": "覆盖 10 位建造者，22 条 X 动态，1 期播客，0 篇博客；数据截止 2026-11-28 06:27 UTC",
+    "generatedAt": "2026-11-29T02:00:00.000Z"
   }
 }
