@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月2日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>2026336</span><span>2026年12月2日 · 星期三</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">Sam Altman：ChatGPT 四周年谈超级智能护栏 · OpenAI Codex 或改名 · Claude Projects 进 Beta</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>ChatGPT 四周年：Altman 谈超智能护栏，OpenAI 疑似大动作，Claude Projects 进 Beta</h1>
+      <p>今天是 ChatGPT 上线四周年。Sam Altman 连发多条推文，既是回忆也是表态。他指出 AI 从四年前蹒跚学步走到今天，社会收获了一份真正的礼物；同时强调对超智能进展需要设定边界——AI 系统若远超我们的理解能力，也可能远超我们的控制能力，短期内瓶颈在于可监控性与对齐，但很快社会必须决定我们究竟能接受 AI 比我们聪明多少。这条长文引发约 1 万点赞与 2800 条回复。</p>
+          <p>同日，OpenAI 的 Thibault Sottiaux（Codex &amp; ChatGPT）暗示明天美东下午 4 点将有一次全球重置，并发起投票问社区是否应把 Codex 改名为 Cursor——超过 4900 人参与。他还透露 2027 将是 Codex Cloud 之年，愿意花五分钟搭建的团队会比本地开发的生产力高出不少。这些信息尚未正式确认，但暗示 OpenAI 可能在 tool-use 产品层面进行重要调整。</p>
+          <p>另一条重量级官宣：Claude Projects 正式进入 Beta，面向 Team 与企业计划用户。官方解释为：给 Claude 布置一个大任务时，它会自动拆分成多个线程并行处理。Dario Amodei 转发的一篇关于网络安全风险的文章也被多位从业者视为当下最值得关注的评估之一。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>Latent Space：你的大脑不是 RAM，个性在湿件里——Google Research 刘胜斌对话</h2>
+      <div class="meta-line">Latent Space · Viren Jain（Google Research）· 2026年11月30日</div>
+      <p>本期核心论点反直觉却扎实：大脑里最重要的东西不在瞬态电信号，而在物理结构本身。嘉宾 Viren Jain 来自 Google Research，团队刚发布果蝇全脑连接组（1000 万神经元、1000 万次突触），社交传播量达 1700 万次浏览。</p>
+          <p>整期围绕一个问题：如果意识只是放电模式，心脏停跳再复苏的人记忆人格应完全丢失——但现实中他们仍是同一个人。这说明编码关键认知的是持久物理结构而非瞬态电流。Jain 还谈到为何团队最初犹豫是否公开数据（Google 每天发生太多事，发不发是商业决策），最终被社区强烈需求说服。</p>
+          <p>对从事 AI 的人而言启示是：如果把大脑类比成 RAM，意识就是纯软件；但如果个性刻在湿件（实际神经连接）里，任何想复制意识的系统都必须同时复制其物理拓扑。这意味着通用智能的实现远不止训练更大的模型，还得理解结构的稳定性如何承载可继承的表征——这正是 neuromorphic computing 和具身 AI 正在回头的方向。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=wxGF8K5Yk-0">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@sama · CEO @OpenAI</span>
+              
+            </div>
+            <p class="voice-quote">ChatGPT 四周年：「AI 从四年前蹒跚学步走到今天，社会收获了一份真正的礼物。我对下一个四年同样充满期待，但仍存保留。我们必须设定一些边界，确保人类始终掌控未来——AI 系统若远超我们的理解能力，也可能远超我们的控制能力。短期内瓶颈在于可监控性与对齐，但很快社会必须决定：我们究竟能接受 AI 比我们聪明多少？这是一个非常深层的问题。」 <a class="read-more" href="https://x.com/sama/status/2127475421830852976" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@thsottiaux · Codex &amp; ChatGPT @OpenAI</span>
+              
+            </div>
+            <p class="voice-quote">明日下午 4 点 PST 一次全球重置——「We're so back」。另发起投票问社区：要不要把 Codex 改名为 Cursor？超 4900 人参与，半数支持改名。他还透露：「2027 将是 Codex Cloud 之年，那些愿意花 5 分钟搭建的人会比本地开发的团队生产力高出一大截。」 <a class="read-more" href="https://x.com/thsottiaux/status/2127632122823549130" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@danshipper · CEO @Every</span>
+              
+            </div>
+            <p class="voice-quote">「前沿 AI 写作输出近期已越过临界点——现在真的够好到当职业写作者用了。」Laura Entis 整理了顶级写作者的最佳实践。他还分享了一个基准测试：让模型把一整本书变成 3D 世界+故事，对比 Claude 与 GPT 的时间分配，发现「非常说明问题」。 <a class="read-more" href="https://x.com/danshipper/status/2127477880775164332" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@petergyang · AI 教育者（Practical AI tutorials）</span>
+              
+            </div>
+            <p class="voice-quote">关于 Newsletter 未来的判断很精准：「agents 消费内容的能力即将超越人类」——目前 agents 已经在读代码和网页，newsletter 不会例外。「写作时要同时考虑两类读者：人和 agent。」人类天生爱看摘要而 agent 不会嫌烦，这对创作者策略有直接启发。 <a class="read-more" href="https://x.com/petergyang/status/2127542229313196080" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Steinberger</span>
+              <span class="voice-handle">@steipete · Polyagentmorous ClawFather · @OpenClaw + @OpenAI</span>
+              
+            </div>
+            <p class="voice-quote">吐槽 X 平台现状：「最让人意外的是 Cursor → Grok Build 的改名——在我眼里 Grok 品牌仍绑着低护栏 NSFW anime 人设，不适合严肃企业产品。」另一条获 2300+ 赞的自我反思：「做了 18 个月才意识到大家都在建同样的东西，越难越慢的事 n+1 时间就会变容易。」 <a class="read-more" href="https://x.com/steipete/status/2127518604203864384" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@levie · CEO @Box</span>
+              
+            </div>
+            <p class="voice-quote">分享了一篇密码学论文结果：针对真实密钥规模的方法仍比现有手段慢得多，无法构成实际威胁——「互联网又活过了一天」。这是他在 AI 安全话题之外相对硬核的一条转发，侧面反映 Box 对基础设施安全的持续关注。 <a class="read-more" href="https://x.com/levie/status/2127539948891050155" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@garrytan · President &amp; CEO @Y Combinator</span>
+              
+            </div>
+            <p class="voice-quote">GBrain 开源且支持自托管，最快上手方式是使用云端 hosted 版本。这是 YC 在 agent infrastructure 领域的最新动作——GBrain 定位为个人知识管理的开放基座，与 GStack 形成一套 builder toolkit。 <a class="read-more" href="https://x.com/garrytan/status/2127642910153900324" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@swyx · Latent Space / Smol AI</span>
+              
+            </div>
+            <p class="voice-quote">四周年这一天发了条感慨：「我清楚地记得当时的位置和穿的衣服。」配图是四年前 ChatGPT 早期测试截图，配文「low key research preview 我的腿」。这是对 Altman 回顾帖的一个温柔呼应——亲历者视角比官方叙事更生动。 <a class="read-more" href="https://x.com/swyx/status/2127626224759714115" target="_blank" rel="noopener">原推 →</a></p>
+          </article>
+    </section>
+
+
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders feed · 11 位建造者 · 22 条 X 动态 · 1 期播客 · 0 篇博客</strong><br>
+      覆盖 11 位建造者，22 条 X 动态，1 期播客，0 篇博客；数据截止 2026-12-01 06:40 UTC<br>
+      生成于 2026-12-02T02:00:00.000Z
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
