@@ -127,7 +127,7 @@ if (!res) {
 }
 console.error(`✓ 使用模型：${usedModel}`);
 const data = await res.json();
-let text = (data?.content || []).map(b => b?.text || '').join('') || '';
+let text = data?.choices?.[0]?.message?.content || (data?.content || []).map(b => b?.text || '').join('') || '';
 // 去掉可能的 ```json 围栏
 text = text.trim().replace(/^```(?:json)?/i, '').replace(/```$/, '').trim();
 // 截取第一个 { 到最后一个 }
