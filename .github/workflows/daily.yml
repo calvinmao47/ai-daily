@@ -92,6 +92,12 @@ jobs:
             git push
           fi
 
+      - name: 推送到企业微信
+        if: steps.guard.outputs.done != 'true' && env.WEWORK_WEBHOOK_URL != ''
+        env:
+          WEWORK_WEBHOOK_URL: ${{ secrets.WEWORK_WEBHOOK_URL }}
+        run: node scripts/notify-wework.mjs
+
       - name: 飞书推送链接
         if: steps.guard.outputs.done != 'true' && env.FEISHU_WEBHOOK != ''
         env:
