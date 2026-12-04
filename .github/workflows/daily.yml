@@ -96,6 +96,7 @@ jobs:
         if: steps.guard.outputs.done != 'true'
         env:
           WEWORK_WEBHOOK_URL: ${{ secrets.WEWORK_WEBHOOK_URL }}
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
         run: node scripts/notify-wework.mjs
 
       - name: 飞书推送链接
