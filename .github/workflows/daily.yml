@@ -93,14 +93,14 @@ jobs:
           fi
 
       - name: 飞书推送链接
-        if: steps.guard.outputs.done != 'true'
+        if: steps.guard.outputs.done != 'true' && env.FEISHU_WEBHOOK != ''
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
         run: node scripts/notify-feishu.mjs
 
       - name: 失败时告警飞书（让断更不再无声无息）
-        if: failure() && steps.guard.outputs.done != 'true'
+        if: failure() && steps.guard.outputs.done != 'true' && env.FEISHU_WEBHOOK != ''
         env:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
