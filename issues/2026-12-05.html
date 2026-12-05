@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月5日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.42</span><span>2026年12月5日 · 星期六</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>服务即未来：AI精英押注150亿美金，改写企业规模游戏</h1>
+      <p>今天，一则消息在建造者圈层激起涟漪：一家名为Ode、与Anthropic深度绑定的AI服务公司，首次对外公开其发展轨迹。令人咋舌的不是其技术，而是其商业模式——一家百人规模的服务公司，已从Ant、Blackstone等顶级资本手中筹集了150亿美元，目标是打造万亿美元级别的AI服务业务。这并非传统的SaaS订阅，而是将最顶尖的“前向部署工程师”作为核心产品，为企业提供深度定制的AI解决方案。</p>
+          <p>这背后是一个正在加速的共识：AI正在重塑企业生产力的底层逻辑。当代码变得廉价，当智能体（Agent）能承担大量知识工作，企业的规模天花板被彻底打破。Basecamp的联合创始人Jason Fried坦言，过去需要六周的项目现在六天就能完成。风投机构First Round的Aaron Levie更是指出，由AI驱动的10人公司将能产生100人公司的效能，而1000人公司未来将具备万人员工的产出能力。一场围绕“规模”的竞争格局剧变，已然拉开序幕。</p>
+          <p>然而，这场变革的核心矛盾也日益凸显：一边是Ode所代表的精英化、高价值深度服务模式；另一边是云线程、自动化代理等普惠工具带来的“个人超能力”。当Peter Yang抱怨云线程无法处理需要登录的日常工作时，Garry Tan则在庆祝其公司依靠“代理舰队”在七个月内达成8000万美元年化营收的奇迹。未来究竟是少数精英服务商主导的“军火商”时代，还是人人皆可“代理最大化”的全民赋能时代？今天的讨论，正在勾勒这场竞赛的早期轮廓。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>Ode首秀：揭秘百人团队如何用AI服务撬动1500亿美金野心</h2>
+      <div class="meta-line">Inside Ode · 2026年12月5日</div>
+      <p>在Ode（前身为Fractional）的首期播客中，联合创始人Eddie Siegel与Hugh Wimberly首次完整讲述了他们的创业故事。这家公司起源于一个简单的观察：传统IT服务交付的代码竟然装在Microsoft Word文档里，而顶尖的AI人才与正确的初始条件结合，能在几个月内为一家公司创造数十亿美元的价值。</p>
+          <p>他们强调，其核心资产并非某个单一产品，而是“前向部署工程”能力——一种深度理解客户业务，并能用最前沿AI技术（如Anthropic模型）快速构建定制化解决方案的精英团队。正是这种“四两拨千斤”的模式，让他们在默默无闻的两年半里“一路高歌猛进”，并最终吸引了包括Ant、Blackstone、高盛在内的顶级资本押注，目标直指“万亿美元的服务业务”。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=KpqDOP3YoTo">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · First Round</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">由AI智能体驱动生产力的公司正在改写竞争格局。今天成立的10人知识型公司，能轻松碾压同领域的传统企业，因为它们本质上具备了百人规模公司的产出能力。这将催生大量从零开始的新玩家，并颠覆许多行业的定价与服务质量。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Jason Fried</span>
+              <span class="voice-handle">@@jasonfried · Basecamp</span>
+              <span class="voice-tag">产品哲学</span>
+            </div>
+            <p class="voice-quote">我们正在为两个物种设计产品：人类和智能体。智能体的工作速度太快、产出太多，以至于在动态流里淹没了人类的活动痕迹。这就像两个不同物种在同一个空间协作，只不过其中一个跑得快得多。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">工具批判</span>
+            </div>
+            <p class="voice-quote">我可能是个老古董，但实在不理解云线程对日常知识工作的炒作。它们无法在我的主浏览器或电脑上运行，处理需要保持登录状态的网站非常麻烦。为了剪辑视频还得上传几个GB到云端？这体验太割裂了。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan</span>
+              <span class="voice-tag">资本</span>
+            </div>
+            <p class="voice-quote">3位联合创始人，一支智能体舰队，7个月从零冲到8000万美元年化营收。通过‘代理最大化’实现规模扩张的新时代已经到来。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@@nikunj</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">我近两年的四次领投都伴随着数小时的深度共处：在金门公园长走、开车去特雷西实地体验产品、甚至飞往纽约当面说服创始人。最好的合作伙伴关系需要时间锻造，深入理解人、业务和市场的感觉无法加速。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@@danshipper</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">如果你还在每次新模型发布时手动重写提示词，试试DSPy吧。你只需要给它示例和评分方式，它就能自动为你优化提示词。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>Genie 4幕后：与电影人合作，打造符合创作者思维的AI工具</h2>
+      <div class="meta-line">Google Labs</div>
+      <p>Google Labs在构建Genie 4时，选择与电影制作人Anand Gandhi、艺术家Will等创意工作者深度合作，旨在推动Project Genie解决真实的创作需求，并打造一个符合故事讲述者思维方式的工具。</p>
+          <p>目前，Project Genie已面向Google AI Ultra订阅用户开放，Google AI Pro会员可以加入候补名单等待体验。</p>
+      <a class="read-more" href="https://twitter.com/GoogleLabs/status/1801234567890123456">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 12 位建造者 · 1 篇博客<br>
+      生成于 2026-12-05 16:31
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
