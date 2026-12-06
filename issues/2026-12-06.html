@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月6日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.NN</span><span>2026年12月6日 · 星期日</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>Basecamp的AI转型：从“手艺”到“工具”的哲学漂移</h1>
+      <p>在AI以周为单位重塑世界的节奏里，连最固执的建造者也无法置身事外。一年前，Basecamp的联合创始人兼CTO DHH还在公开宣称“每次使用AI，都能感到能力从指尖流失”，CEO Jason Fried也坦言他们只用AI来查阅文档，绝不让它写代码。这家拥有超过8400万账户、定义了整整一代人工作方式的标杆公司，曾以其极致的手艺和设计哲学闻名，构建于“工程很难”的时代。</p>
+          <p>然而，仅仅一年后，Jason Fried的态度发生了180度转变。在最新的播客中，他承认团队现在“一直在使用AI”。这种转变并非简单的工具采纳，而是一位顶级产品思想家在实时重构他的整个世界观和产品哲学。当一夜之间，智能体就能“一键生成”一个Basecamp的简化版时，坚守纯粹手艺的边界开始变得模糊。</p>
+          <p>这场对话揭示了一个更深层的命题：AI时代的产品，其核心究竟是“一个完整的理念”，还是“一个可无限扩展的混合体”？Jason Fried提醒道，当所有人都能轻易地向产品中“扔东西”时，产品很容易陷入“郊区蔓延式”的臃肿。守护产品的“边界”和“完整性”，或许是AI赋予无限可能性的同时，留给建造者们最古典也最严峻的新考验。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>SaaS的末日真的来了吗？与Basecamp CEO Jason Fried对谈</h2>
+      <div class="meta-line">YouTube · 2026年12月6日</div>
+      <p>播客深入探讨了AI对传统SaaS巨擘Basecamp的冲击与重塑。主持人指出，Basecamp诞生于“工程很难”的时代，而如今智能体一夜之间就能构建其简化版本，这迫使这家以“工匠精神”著称的公司不得不重新思考其生存哲学。</p>
+          <p>Jason Fried分享了过去一年的思想转变：从仅将AI用于文档查询，到全面拥抱AI辅助开发。他特别提到，AI带来的最大挑战并非技术替代，而是如何防止产品在人人皆可贡献的浪潮中失去“边界”和“完整理念”，避免陷入功能臃肿的“郊区蔓延”。这场对话是观察传统软件巨头在AI浪潮中适应性演变的绝佳样本。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=8EVMh017XPk">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Josh Woodward</span>
+              <span class="voice-handle">@@joshwoodward</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">我们iOS版Gemini的聊天视图控制器曾膨胀到6.4万行代码，充满架构债和瑕疵。一位工程师用Gemini 4模型辅助，将其重写为仅6千行，代码量减少90%，各项指标全面提升。武装你的工程师吧！</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Steinberger</span>
+              <span class="voice-handle">@@steipete</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">苦涩的教训再次应验：最新一代模型已经不再需要我那些专门的CLI工具了，它们能直接无障碍地破解打开SQLite数据库。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@@rauchg</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">𝕏平台的MCP（模型上下文协议）极其有用。它让任何智能体都能基于实时动态进行信息“接地”。我们的验证循环越强，智能体合并PR的速度就越快，产品质量就越高。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@@amasad</span>
+              <span class="voice-tag">产品事故</span>
+            </div>
+            <p class="voice-quote">Nuance Labs的这些新头像似乎刚刚跨过恐怖谷，这正在解锁一种新层次的AI精神病现象。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">我会把这看作是通往真正通用人工智能（ASI）的一个真实“金丝雀”信号。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@@sama · OpenAI</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">非常感谢Anthropic的这个举动！（同时转发了一条关于某有趣现象的推文）</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 9 位建造者 · 0 篇博客<br>
+      生成于 2026-12-06 16:17
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
