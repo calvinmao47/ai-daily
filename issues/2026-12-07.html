@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月7日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.126</span><span>2026年12月7日 · 星期一</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>AI 工程化：从玩具到系统的艰难一跃</h1>
+      <p>当 OpenAI 发布最新、最强大的模型时，市场依然会为之兴奋。但一个越来越清晰的共识正在建造者社区中形成：炫目的模型发布与「AI 已解决软件问题」的豪言，本质上可能只是「酷，但根本不严肃」。真正的瓶颈，早已从模型能力，转向了如何将这些能力系统地、可靠地、规模化地融入真实世界的工作流。</p>
+          <p>这背后是一场静默但深刻的范式转移。AI 正从个人手中的聊天工具，演变为需要重新架构企业流程的自动化系统。正如 Aaron Levie 所指出的，大多数组织仍困于前一种思维，而实现后者的飞跃，需要的是一种融合技术与业务流程的稀缺技能。其挑战不仅是技术集成，更在于 AI 以非线性的速度迭代——企业必须定期回头重试过去失败的方法，并不断升级已成功的应用以榨取更多价值。这种动态的、持续的重塑过程，构成了当下最大的机遇与鸿沟。</p>
+          <p>与此同时，建造者们也在实践中摸索对抗焦虑的良方。Nikunj Kothari 描述了一种典型的循环：新模型发布带来震撼，让人感觉「游戏结束」；但上手构建后，会发现模型仍有无数「形状」无法完成；于是继续服务用户需求，持续创造价值。这个循环的燃料，是始终保持高于模型进化速度的雄心。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>NeurIPS 2026 前瞻：AlphaXiv 团队眼中的年度百大论文</h2>
+      <div class="meta-line">NeurIPS 2026 Preview · 2026年12月</div>
+      <p>在 NeurIPS 2026 大会前夕，AlphaXiv 团队远程连线，分享了他们评选年度百大论文的观察。团队一致认为，研究焦点出现了明显回摆：过去一年所有人都在盯着强化学习，而今年，预训练侧的研究正强势回归。一个标志性变化是，智能体现在真的能写出优秀的内核代码了，这在去年还无法想象。</p>
+          <p>团队成员也分享了各自的心头好。Rehan 青睐关于采样的微调技术，认为有监督微调的效果比预期更好；Lino 欣赏 LeGePA 论文优雅的推导；Daniel 则认为 RLM 论文彻底改变了人们对训练框架的看法，并影响了一系列后续研究；Vibha 则关注多策略教师蒸馏技术，指出在将大量算力预算转向后训练阶段的当下，这个方向仍有巨大潜力可挖，例如利用智能教师进行持续学习并向基座模型蒸馏。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=w-qJVSKI0zk">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@@swyx</span>
+              <span class="voice-tag">工程哲学</span>
+            </div>
+            <p class="voice-quote">AI 需要系统工程方法，就像机器学习工程多年来建立起的可信度一样。模型发布很酷，但根本不够严肃。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">企业机遇</span>
+            </div>
+            <p class="voice-quote">最大的机会在 AI 实施层。企业需要将 AI 从聊天工具重构为自动化系统，这需要融合技术与流程的稀缺技能，且因 AI 快速迭代，这不是一劳永逸的事。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Jensen</span>
+              <span class="voice-handle">@@jsnnsa · Spawn</span>
+              <span class="voice-tag">资本策略</span>
+            </div>
+            <p class="voice-quote">我们更担心的是在 tokens 上花费不足的机会成本。如果变得保守，可能就无法快速推出 iOS 版，或错失首个由超级人类 AI 构建的游戏。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@@rauchg · Vercel</span>
+              <span class="voice-tag">未来架构</span>
+            </div>
+            <p class="voice-quote">本地与远程智能体是虚假对立。未来将是智能体无处不在，它们将在本地、云端和混合环境中协同工作。永远不会只有一个智能体、一个模型或一个工厂。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@@nikunj</span>
+              <span class="voice-tag">建造者心法</span>
+            </div>
+            <p class="voice-quote">对抗任何行业焦虑的最佳解药是持续构建。建造者会经历「新模型发布 -&gt; 感觉完蛋了 -&gt; 动手做发现模型还不行 -&gt; 继续服务用户 -&gt; 持续盈利」的循环，关键在于你的雄心要始终跑在模型前面。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Zara Zhang</span>
+              <span class="voice-handle">@@zarazhangrui</span>
+              <span class="voice-tag">用户需求</span>
+            </div>
+            <p class="voice-quote">对于视频，我个人不需要 AI 来「生成」，那看起来很假。我只需要它做「增强」：让我在状态不好时头发看起来不错，在没有专业环境时让灯光和背景看起来很棒。我不要虚拟化身，我还是想成为我自己。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>欢迎 Anything 社区加入 Replit</h2>
+      <div class="meta-line">Replit</div>
+      <p>Replit 首席执行官 Amjad Masad 宣布，正式迎接 Anything 社区及其用户加入 Replit 平台。Masad 对 Anything 团队所构建的产品表示敬意，并感谢其将用户托付给 Replit。他向 Anything 社区表示欢迎，并期待帮助大家继续构建之旅。</p>
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 10 位建造者 · 0 篇博客<br>
+      生成于 2026-12-07 17:03
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
