@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月9日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.01</span><span>2026年12月9日 · 星期三</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>当AI助手开始自己花钱：智能体经济学的引爆点</h1>
+      <p>如果有一天，你的AI助手不再只是帮你搜索信息或生成文本，而是自行调用API、支付费用，甚至管理自己的数字钱包，世界会变成什么样？这个看似科幻的场景，正成为2026年末AI建造者们最激烈的辩论场。从OpenRouter被Stripe收购，到Apify这类工具平台收入暴涨，信号已经再清晰不过：为智能体（Agent）服务的“工具经济”正在成型，而支付可能是其中最关键的引爆点。</p>
+          <p>红杉资本合伙人Alfred Lin提醒我们，当年人们同样对在互联网上输入信用卡信息感到不安。历史的惯性或许会重演，但这一次，交易的主体和对象都发生了根本性转变。智能体消费的第一件商品，可能不是一双鞋，而是一次关键的API调用。当AI拥有经济自主权，我们构建的将不再是一个更高效的助手，而是一个全新的、自主的经济行为体网络。这场变革的深度，远超优化现有流程，它关乎权力、信任与价值的重新分配。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>智能体商务的现状：当工具平台成为新支付层</h2>
+      <div class="meta-line">The State of Agentic Commerce · 2026-12-09</div>
+      <p>本期播客深入探讨了为AI智能体构建工具服务的经济学。Apify CEO Jan Čurn透露，公司每月向创作者支付的费用高达200万美元，是去年的四倍。其平台通过单一API密钥提供约10万个工具，正被许多人视为“工具领域的OpenRouter”。</p>
+          <p>核心议题是：智能体是否需要全新的支付轨道？讨论认为，为了让智能体完成更复杂、更长期的任务，赋予它们资金和经济自主权将是必然。这不仅是技术问题，更是关于如何在一个由非人类主体驱动的经济中建立信任和审计机制。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=RgKcyG61-3Y">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@@swyx</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">欢迎来到模拟的第五阶段：从虚拟现实到后现实。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">AI时代之前：会议太多，文档太多，产出太少。AI时代之后：智能体和团队不停地产出，很多领导者甚至不知道门后正在发生什么。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nan Yu</span>
+              <span class="voice-handle">@@thenanyu</span>
+              <span class="voice-tag">产品哲学</span>
+            </div>
+            <p class="voice-quote">随着智能体变得更聪明，软件应该变得更“笨”。对现有巨头的最大考验，在于他们是否愿意砍掉那些被老用户喜爱、但已冗余的功能。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@@amasad</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">高德纳曾为书籍中的每个错误支付2.56美元支票。但从今年五月起，错误报告如潮水般涌来，一封邮件甚至附带了91个错误，他不得不暂停悬赏以继续工作。这暗示了AI在代码审查等领域的爆炸性潜力。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">我现在最喜欢对智能体说的魔法词是“技能化”。如果我想让智能体把某件事做得更好，它会记住并存入技能文件，从此以后就照此执行。情境学习是被普通AI用户严重低估的能力。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@@claudeai · Anthropic</span>
+              <span class="voice-tag">产品动态</span>
+            </div>
+            <p class="voice-quote">Claude现已集成QuickBooks，可帮您分类业务交易、核对账户、管理账单。所有更改在保存前均需您审核批准。该功能已在美国所有Claude计划中上线。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>Claude集成QuickBooks，AI助手正式切入企业财务流程</h2>
+      <div class="meta-line">Anthropic</div>
+      <p>Anthropic宣布Claude AI全面集成QuickBooks财务管理软件。用户现在可以在Claude内直接连接银行账户、信用卡，并导入来自Shopify、PayPal、Stripe和Square的销售数据，实现交易分类、账户核对和账单管理。</p>
+          <p>关键设计在于“人在回路”：所有由Claude建议的财务变更，在最终保存到QuickBooks之前，都必须经过用户审查和批准。这体现了在涉及敏感财务操作时，AI应用对安全性和可控性的优先考量。此举标志着通用AI助手正从内容生成向核心业务流程自动化纵深迈进。</p>
+      <a class="read-more" href="https://www.anthropic.com/news">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 10 位建造者 · 1 篇博客<br>
+      生成于 2026-12-09 20:04
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
