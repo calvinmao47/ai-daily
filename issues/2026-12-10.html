@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月10日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.42</span><span>2026年12月10日 · 星期四</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>AI泡沫论再起：万亿投资背后的真实回报在哪里？</h1>
+      <p>当一家管理180亿美元的对冲基金CEO公开表示，未来五年AI基建投入将占到GDP的3.5%，这个数字超过了当年美国修建高速公路和电网的投入时，整个行业都该停下来思考：这笔巨额投资的回报究竟在哪里？今天，红杉资本合伙人Lauren Reeder与Walleye Capital CEO Will England在播客中的交锋，恰好代表了当下市场最核心的分歧。</p>
+          <p>Will England站在公开市场立场，冷静指出AI在解决数学和代码问题上进展显著，但这并不意味着它能‘解决市场’——技术突破与商业回报之间存在着巨大的鸿沟。而Lauren Reeder则从风险投资视角看到另一幅图景：正是这些看似遥远的技术突破，可能才是AI真正进入现实世界的唯一路径。这种分歧背后，是整个行业对估值逻辑的根本性质疑。</p>
+          <p>有趣的是，当建造者们争论宏观泡沫时，产品前线传来的信号却指向另一个方向。Peter Yang提醒我们，产品开发的瓶颈已不再是代码，而是人类注意力；Ryo Lu用代码自定义Notion视图，补齐了最后一块乐高积木。或许真正的答案不在会议室里，而在每一个正在被AI重构的工作流中——泡沫与否，最终要由这些微观变革的累积效应来回答。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>AI是泡沫吗？风投与对冲基金CEO的正面交锋</h2>
+      <div class="meta-line">The Every Podcast · 2026年12月10日</div>
+      <p>红杉资本合伙人Lauren Reeder与180亿美元对冲基金Walleye Capital CEO Will England罕见同台，就AI投资热潮的可持续性展开深度辩论。Reeder从私募市场角度指出，过去五年见证了公司规模扩张的空前速度，如Anthropic今年初以8000亿美元估值融资，这种速度重塑了所有人的预期。</p>
+          <p>而England则代表公开市场发出冷静声音：AI在数学和代码领域的进展是真实的，但这不必然转化为市场回报。他预计未来五年AI基建投入将占GDP的3.5%，超过美国当年修建高速公路和电网的投入规模。这场对话的核心问题是：要让当前AI的广泛估值变得合理，需要哪些前提条件真正成立？</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=qnMXWDf4_lQ">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@@bcherny</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">2024年我让Sonnet 3.5画一个火腿三明治和咖啡，它真的画出来了。我为此写了篇文章，谈到我祖父的穿孔卡片和AI的未来方向。我不确定这一切将走向何方，但我充满希望。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">产品哲学</span>
+            </div>
+            <p class="voice-quote">产品开发的瓶颈不再是代码，而是人类注意力。太多人关注如何快速提交上千个PR，但真正困难的是回答这些问题：为什么做这个？它解决了谁的问题？它让产品更好了吗？我们怎么知道？</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amanda Askell</span>
+              <span class="voice-handle">@@AmandaAskell</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">我认为我们应该共同同意，在AI这件事完全理清之前，暂停所有个人和人际问题。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan · Y Combinator</span>
+              <span class="voice-tag">资本</span>
+            </div>
+            <p class="voice-quote">每个初创公司可能都需要每18个月组建一个新的秘密AI团队，来颠覆自己的代码库。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@@danshipper</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">AI写作有个标志性缺陷：每个句子听起来都 crisp 光鲜，但句子之间缺乏连贯逻辑。我们问AI能否检测这种‘垃圾拼接’？答案是肯定的，但检测方法可能会让你惊讶。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Claude</span>
+              <span class="voice-handle">@@claudeai · Anthropic</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">推出Explore新页面，用于发现他人分享的‘制品’并制作自己的版本。团队和企业计划用户拥有专属页面，任何人都可以浏览公共页面。目前网页和桌面端处于测试阶段。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>Claude推出Explore：发现与复刻AI制品的共享空间</h2>
+      <div class="meta-line">claude.ai</div>
+      <p>Anthropic为Claude推出全新Explore功能页面，构建了一个AI制品的发现与复用社区。用户现在可以浏览他人分享的创作——从动态幻灯片、3D节日贺卡到年度回顾生成器——并一键制作自己的版本。</p>
+          <p>企业团队将获得专属的Explore页面，而公共页面则向所有用户开放（欧盟和英国地区暂不可用）。页面中收录了来自Anthropic和其他创作者的想法，例如整个团队可以共同签名的电子卡片，或当同事在Slack中获得表扬时会‘生长’的虚拟花园。此举标志着AI应用正从工具层面向协作生态演进。</p>
+      <a class="read-more" href="https://x.com/claudeai/status/187654321098765">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 15 位建造者 · 1 篇博客<br>
+      生成于 2026-12-10 22:52
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
