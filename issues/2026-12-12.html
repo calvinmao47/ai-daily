@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月12日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.01</span><span>2026年12月12日 · 星期六</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>当AI从写代码迈向造公司</h1>
+      <p>NeurIPS的余温尚未散去，悉尼的风却吹向了另一个更现实的方向。今天，所有人的目光都聚焦在Lovable这家估值130亿美元的‘氛围编程’机器上。它不是又一个酷炫的演示，而是一个每年产生6亿美元收入、用户构建了超过7000万个项目的庞然大物。它的故事揭示了一个正在发生的深刻转变：AI工程的重心，正从辅助程序员，转向彻底取代传统软件开发流程，直接为‘非技术’建造者提供完整的商业基础设施。</p>
+          <p>这听起来像是一个‘软件终结者’的故事，但Lovable的CTO Fabian Hadin在AEI Code的分享中透露了更复杂的真相。他们不得不为应对海量AI代理的工作负载，构建了极其复杂的分叉动态系统。用户在前端轻松‘氛围编程’，后端却在运行一场静默的技术革命——比如用Rust完全重写了Vite（代号‘橙汁’）。这标志着一个新范式的成熟：AI不再是工具，而是成为云、业务逻辑乃至整个公司形态的‘建造层’。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>解剖Lovable：130亿美元氛围编程机器的工程内幕</h2>
+      <div class="meta-line">Latent Space × Syntax.fm · 2026年12月12日</div>
+      <p>本期播客来自NeurIPS悉尼现场的AEI Code特别录制，对话嘉宾是史上增长最快的编码代理与软件工厂之一Lovable的CTO兼联合创始人Fabian Hadin。这家公司以130亿美元估值、6亿美元年化收入、月访问量超10亿的规模，正在重新定义‘软件构建’的含义。</p>
+          <p>讨论深入到了Lovable不为人知的后端工程：他们如何为海量的非技术用户和代理工作负载，构建极其复杂的基础设施（例如分叉动态系统），以及他们‘氛围编程’出一个完整的Rust版Vite重写项目‘橙汁’的趣闻。这揭示了一个核心洞察：Lovable的目标用户并非工程师，而是任何想在线构建业务的人，它本质上是Stripe、Wix、Squarespace和WordPress的雄心组合，是‘SaaS末日’趋势下涌现的新一代商业云。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=BSh9_j5MtOA">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@@rauchg · Vercel</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">未来回看今天的‘前AI’软件工程，我们会感叹：‘我们当年全是手工完成的？！’ 我们的工作已从‘开发者体验工程’转向‘评估工程’，只为让AI代理发挥最佳性能。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@@amasad · Replit</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">基于公开数据训练的AI模型理应成为公共品。至少，预训练的基础模型应该公开，而企业可以在私有数据和环境上继续训练并保留私有模型。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">AI前沿进展与企业实际应用之间存在巨大的套利空间。几乎每周都有新的最佳实践、新模型、新能力类别、新安全范式出现，仅仅是跟上节奏就难如登天。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Matt Turck</span>
+              <span class="voice-handle">@@mattturck</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">我与Factory CEO的对话核心是：‘每一款软件都将需要被持续不断地重写’。这定义了软件工厂时代的本质。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@@bcherny</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">我散步时向Duet口述待办清单，回来时Claude要么已经提交可用的PR，要么代码已经落地待用。它已结束研究预览，在更多场景可用。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Madhu Guru</span>
+              <span class="voice-handle">@@realmadhuguru</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">模型智能指数级增长，我们在X上的‘角色扮演’游戏跟得上吗？我们假装对纳维-斯托克斯方程和黎曼猜想感到‘脑洞大开’，但很快突破将出现在生物、医学、材料科学领域，我们得在几小时内对所有这些建立起‘坚定看法’。准备好。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>Claude Duet更新：减少询问，扩展可用性</h2>
+      <div class="meta-line">Anthropic</div>
+      <p>Claude Duet进行了重要更新，在处理邮件、日历和文档相关工作时，需要向用户确认的频率降低了约三分之一。用户现在可以一次性告知它哪些步骤可以无需询问直接执行。不过，对于支付、删除等高风险操作，它仍被设计为在执行前寻求用户批准。</p>
+          <p>该功能现已登陆iOS、Android、Mac和网页端。企业版用户可通过销售团队申请私有测试版访问权限，团队也正在努力将其推广至欧洲经济区、英国和瑞士。</p>
+      <a class="read-more" href="https://www.anthropic.com/news">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 16 位建造者 · 1 篇博客<br>
+      生成于 2026-12-12 00:46
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
