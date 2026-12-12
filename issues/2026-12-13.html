@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月13日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.42</span><span>2026年12月13日 · 星期日</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>GPT-6.3 Astra 登场：AGI幻象与软件重写的现实</h1>
+      <p>OpenAI 十一岁生日这天，GPT-6.3 Astra 的发布几乎抢走了所有风头。重置按钮引发的三倍用量峰值，以及如潮水般涌现的‘AGI已至’的惊呼，构成了今天 AI 圈最喧闹的背景音。然而，在炫目的技术演示与社交媒体狂欢之下，一场更深远的变革正在悄然发生——软件本身的存在方式，正被重新定义。</p>
+          <p>Factory 联合创始人 Matan Grinberg 在播客中抛出了一个大胆的论断：未来六到十二个月内，每一款软件都可能需要被重写，至少是部分重写。这并非危言耸听，而是基于 AI 编码能力（尤其是 Astra 这类模型带来的新范式）的质变。当模型不仅能生成代码片段，还能理解复杂需求、进行持续迭代时，软件从‘建造’到‘生长’的转变就开始了。旧的架构、旧的开发流程，都将面临根本性的挑战。</p>
+          <p>因此，今日的主线并非仅仅是庆祝又一个‘史上最强模型’的诞生，而是审视这场由 Astra 等前沿模型驱动的‘软件重写’浪潮。从 Vercel 利用 AI 加速自身开发的惊人案例，到 Replit CEO 感叹模型突破项目瓶颈，再到建造者们对‘提示即定制’的软件分发新范式的讨论，信号已经清晰：AI 正在从辅助编程的工具，转变为软件生命周期的核心参与者。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>每一行代码都将被重写：AI 时代的软件危机与机遇</h2>
+      <div class="meta-line">MAD Podcast · 2026年12月</div>
+      <p>Factory CEO Matan Grinberg 在播客中直言，未来半年到一年，几乎所有软件都可能需要被重写或大幅修改。这位拥有理论物理背景的创始人将之称为行业的‘觉醒时刻’。他认为，当前 AI 模型能力的跃升，其意义不亚于证明黎曼猜想，迫使整个软件行业必须加速行动。</p>
+          <p>Grinberg 特别指出，真正的挑战从来不是‘写代码’本身，而是理解问题、设计系统和管理复杂性。随着 AI 编码能力的指数级提升，这些更高层次的任务将成为开发者的核心工作。同时，他也提醒业界对‘量子加密危机’等话题保持理性关注，避免被制造恐慌的流量所误导。</p>
+      <a class="read-more" href="https://www.youtube.com/@DataDrivenNYC/videos">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">GPT-6.3 Astra 意味着一切与编码相邻的领域都将迎来加速。编码已渗透到设计、网络安全、制造、生命科学等无数领域，当智能体能使用任何工具或编写代码解决问题时，自动化将席卷更广泛的任务。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nan Yu</span>
+              <span class="voice-handle">@@thenanyu</span>
+              <span class="voice-tag">产品哲学</span>
+            </div>
+            <p class="voice-quote">模型已经足够好，分发单人软件最有效的方式，就是给对方一份相当完整的规格说明，让他们的 Codex 在本地直接构建出来。如果不满意，提示几次就能按需定制。这才是真正可塑的软件。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@@rauchg · Vercel</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">Vercel 的发布速度确实惊人。而我们越是利用 Vercel 来构建 Vercel 自身，速度就越快。还记得当初有人质疑 AI 编程的价值吗？</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">祛魅</span>
+            </div>
+            <p class="voice-quote">大家都在说 Astra 6.3 是 AGI，我让它用 threeJS 和 Blender 重现 GTA 6 预告片的四个场景。结果还行，但我期待更高。奇怪的是，99% 这类生成内容并没有变成任何真正可玩的、能留存下来的游戏。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@@amasad · Replit</span>
+              <span class="voice-tag">突破</span>
+            </div>
+            <p class="voice-quote">我的一个机器学习项目之前遇到了瓶颈，过去三代模型都毫无进展，但 6.3 Astra 终于突破了！</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@@danshipper</span>
+              <span class="voice-tag">模型观察</span>
+            </div>
+            <p class="voice-quote">分析各前沿模型的写作模式：Astra 6.3 的句子简短，回答简洁，这既是其优势也是弱点。它的写作模式比 6.2 及其他模型更随意、更贴近现实，更常使用‘你’并谈论具体事物。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>谷歌 Project Genie 开放实时体验，无需订阅或邀请</h2>
+      <div class="meta-line">Google Labs</div>
+      <p>谷歌实验室宣布，其 Project Genie 项目现已向所有人开放实时体验，无需订阅或邀请。用户只需登录，即可加入实时会话，与他人共同实时引导事件发展。此外，Google AI Ultra 订阅用户可以从直播应用中选择并开启自己的直播。此举旨在降低体验门槛，推动集体实时交互式 AI 应用的探索。</p>
+      <a class="read-more" href="https://x.com/GoogleLabs/status/1874102039844884872">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 16 位建造者 · 1 篇博客<br>
+      生成于 2026-12-13 01:10
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
