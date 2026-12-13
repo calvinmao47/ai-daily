@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月14日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.01</span><span>2026年12月14日 · 星期一</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>Astra 6.3 的奇点时刻：从代码到现实，智能代理正在接管一切</h1>
+      <p>当 Cognition 的 CEO Scott Wu 在播客里说“总有一天 Devin 会取代我成为 CEO”时，这听起来像遥远的科幻。但今天，从 X 上建造者们用 GPT-6.3 Astra 修网络、优化电视、甚至点龙虾沙拉的实况来看，那个“总有一天”可能比我们想象的更近。代理智能（Agentic AI）正从代码生成的单一维度，爆炸式地渗透进现实世界的毛细血管。</p>
+          <p>这不再是“AI 能否写代码”的疑问，而是“AI 能多快、多深地重组工作流”的竞赛。Box 的 Aaron Levie 精准地指出了杠杆的传递路径：软件工程领域因 AI 获得的巨大效率提升，将如潮水般涌向游戏、影视、制造、机器人、生命科学和金融。一切以信息处理和创造为核心的领域，都将被重塑。</p>
+          <p>然而，真正的分野或许在于“接管”与“增强”的微妙平衡。当 Garry Tan 宣称用 Astra 6.3 同时修复所有项目比玩《GTA6》更有趣时，我们看到的是一种极致的工具狂热。但另一边，Peter Yang 在通关《GTA6》后却感慨，游戏中每个角落的手工打磨，是当前任何没有人类指引的 AI 都无法企及的。这提醒我们，在追逐效率奇点的路上，人类独特的意图、情感与匠心，依然是不可替代的坐标。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>Devin 如何在两年内做到13亿美元营收？Cognition CEO 谈智能代理的未来</h2>
+      <div class="meta-line">YouTube · 2026年12月13日</div>
+      <p>Cognition 联合创始人兼 CEO Scott Wu 在播客中分享了他的信念：终有一天，AI 智能体 Devin 将能取代他成为 CEO。他认为，任何人类从事的特定知识工作，没有理由认为计算机无法同样做到。世界上的每个主要组织，其运行速度都应该快上五倍。</p>
+          <p>Scott 回顾了过去两年半 AI 领域的爆炸式发展，其速度甚至超过了最雄心勃勃的预测。他感觉一切正变得更加“真实”——从最初看着模型对话、推测强化学习（RL）可能有效，到如今见证 AI 实验室上市、全球出现大规模应用。他强调，在智能的增量价值方面，“我们什么都还没看到”，暗示增长曲线才刚刚开始。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=K-7ml6dpVJo">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">任何纯代码或与代码相关的领域，都将因 AI 获得巨大的加速。软件工程中显现的杠杆效应，将流入游戏、电影制作、制造、机器人、生命科学、金融等由信息处理和创造驱动价值的领域。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@@sama · OpenAI</span>
+              <span class="voice-tag">产品</span>
+            </div>
+            <p class="voice-quote">6.3 Astra 可以创建复杂的软件系统、发现新的数学、自动化大量枯燥工作、控制机器人，甚至还能给你点一份龙虾沙拉。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@@nikunj</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">回家一小时，让 AI 诊断并修复了拖慢网速的网线、优化了两台电视的系统、还定制了一个比原装好得多的安防摄像头应用。接下来准备让它去跟父母订阅的各种服务商砍价。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">《GTA6》的每个角落都经过手工精心打磨，我不认为有任何 AI 能在没有人类指导的情况下生成接近此水准的内容。期待更多开发者能兼顾匠心并善用最好的 AI 工具来实现梦想。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">用 Astra 6.3 同时修复手头所有项目，比周六玩一整天《GTA6》还要带劲。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@@adityaag</span>
+              <span class="voice-tag">资本</span>
+            </div>
+            <p class="voice-quote">一个核心观察：开源模型被广泛使用，闭源模型则能赚到钱。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 13 位建造者 · 0 篇博客<br>
+      生成于 2026-12-14 00:27
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
