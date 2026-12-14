@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月15日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.42</span><span>2026年12月15日 · 星期二</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>当AI一夜之间能复刻Basecamp，软件公司的护城河在哪里？</h1>
+      <p>一年前，项目管理软件巨头Basecamp的创始人们还在公开质疑AI写代码的实用性，CTO甚至觉得‘每次用AI，都能感到能力从指尖流失’。如今，他们却已全面拥抱AI工具。这个转变背后，是AI正在重塑软件工程的基本面：过去需要数十人团队数月才能完成的核心功能，如今一个AI代理或许一夜之间就能搭出雏形。</p>
+          <p>这引发了一个根本性问题：当技术实现的壁垒被AI急剧削平，软件公司的护城河还剩下什么？Basecamp CEO Jason Fried在播客中给出了他的思考——产品仍需有‘棱角’和‘完整的想法’。他警惕地称之为‘产品的郊区蔓延’，即功能的无序堆砌。在AI时代，清晰的愿景、独特的设计哲学和‘手工艺人’般的品味，或许比代码本身更具防御性。</p>
+          <p>这不仅仅是Basecamp的故事。从哈佛计算机专业人数锐减，到全球开发者讨论如何用‘代币’重写人类构建的技术基石，我们正见证一个拐点：工程实现的门槛无限降低，而产品定义、审美判断和系统思维的价值被前所未有地放大。软件的经济学正在被重写，而真正的建造者，正在重新定义什么才是无法被AI一夜复制的核心资产。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>SaaS末日真的来了吗？与Basecamp CEO Jason Fried的对谈</h2>
+      <div class="meta-line">Dwarkesh Patel · 2026年11月</div>
+      <p>拥有超过8400万账户的Basecamp，定义了一代人的工作方式和软件构建理念。但它的诞生源于‘工程很难’的时代。如今，AI代理可能一夜之间就做出一个简化版。主持人Dwarkesh Patel邀请CEO Jason Fried，探讨在AI时代运营这样一家标志性公司的真实感受。</p>
+          <p>Fried坦言，最大的新挑战是防止‘产品的郊区蔓延’。当人人都能轻易地在产品中混入各种想法时，保持产品的清晰愿景、边界和完整性变得至关重要。他将其视为一个‘甜蜜的烦恼’。这场对话揭示了一个深刻转变：即使是最顶尖的产品思考者，也在实时调整其整个哲学和世界观，以应对AI带来的冲击。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=8EVMh017XPk">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@@amasad · Replit</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">全球大量关键基础设施运行在陈旧的软件上，因为现代化改造在经济上不可行。AI正在改变软件经济学，最终将力量平衡向网络防御者倾斜。我们正进入‘自愈’软件的时代。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@@rauchg · Vercel</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">我们正在见证从未接触过代码的人构建出令人惊叹的东西，这会让一些‘专家’非常恼火。工程始终是为了大规模地为客户带来愉悦。如果你对过去50年一无所知，不必感到胆怯，专注于交付产品。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">产品趋势</span>
+            </div>
+            <p class="voice-quote">游戏、动画、电影等创意产业即将因AI代理而发生巨变。我们能以极低的成本和时间产出最高质量的内容。这是独立制作人的黄金时代，拥有品味的专家将最具优势。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan · Y Combinator</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">你仍然有自己的护城河：你的品味、你的能动性、你和公司的知识库、你的技能文件、你对AI输出的确定性测试。你真的应该构建自己的‘G-Stack’，使用自己的‘G-Brain’。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Zara Zhang</span>
+              <span class="voice-handle">@@zarazhangrui</span>
+              <span class="voice-tag">行业观察</span>
+            </div>
+            <p class="voice-quote">哈佛大学计算机科学专业人数在2025至2026年间下降了25%，而哲学专业人数却在增长。这或许暗示着技术实现能力普及后，人文思辨的价值回归。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@@nikunj</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">2027年将是人类开始使用代币重写由人类编写的每一个技术架构基础模块的一年，同时也将使用大量代币作为权宜之计来保护公司免受恶意攻击。市场尚未完全消化这一点。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>自愈软件时代的来临</h2>
+      <div class="meta-line">Semafor</div>
+      <p>Replit CEO Amjad Masad在Semafor撰文指出，AI从根本上改变了维护和升级老旧软件系统的经济性。过去，由于成本过高，许多关键基础设施（如金融、能源系统）只能运行在过时的代码上，构成巨大的安全漏洞。</p>
+          <p>如今，AI不仅能理解复杂、陈旧的代码库，还能自动生成补丁、进行安全审计甚至重写模块。这标志着‘自愈软件’时代的开端，软件维护的天平正在从攻击者向防御者倾斜。这一转变对全球网络安全格局将产生深远影响。</p>
+      <a class="read-more" href="https://www.semafor.com/article/self-healing-software-era">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 10 位建造者 · 1 篇博客<br>
+      生成于 2026-12-15 01:51
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
