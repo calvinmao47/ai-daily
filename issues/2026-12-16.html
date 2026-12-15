@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月16日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.01</span><span>2026年12月16日 · 星期三</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>「数据墙」前哨战：合成数据的崛起与真实数据的边界</h1>
+      <p>就在今天，OpenAI的Skydive功能以其对音频和视频的原生理解，再次引爆了关于AI进化速度的讨论。人们惊叹于它带来的「超人体验」，但这背后，一场关于AI训练数据未来的更深层辩论，正在顶级建造者圈内悄然展开。核心议题是：我们是否真的已经穷尽了互联网公开数据？合成数据是突破「数据墙」的万能钥匙，还是只是通往下一个瓶颈的桥梁？</p>
+          <p>最新的播客对话揭示了一个关键分歧点。有观点认为，Ilya Sutskever等人关于「互联网公开数据已耗尽」的前提假设可能并不成立。这不仅仅是数据量的问题，更是数据质量和获取方式的革命。当所有人都在谈论合成数据时，一些建造者开始重新审视「未开发的互联网」——那些未被有效抓取、结构化的高质量数据源，以及通过强化学习从交互中产生的「新数据」。</p>
+          <p>这场辩论的实践意义重大。它直接关系到企业是应该押注于构建自己的专有数据飞轮与模型，还是依赖基础模型的通用能力进行微调。正如一位CEO所洞见的，未来的护城河将不再仅仅是数字产出本身，而是那些AI难以加速的环节：物理世界的约束、用户网络效应、深厚的客户信任，以及基于独特反馈循环构建的专有洞察。数据策略，正成为AI时代最核心的竞争壁垒。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>AI训练数据的下一站：合成数据、强化学习与自建模型</h2>
+      <div class="meta-line">The AI Podcast · 2026年12月16日</div>
+      <p>在本期播客中，刚刚成为独角兽的Datalogy创始人Ari受邀进行了一次深度对话。讨论没有停留在对合成数据的泛泛而谈，而是深入探讨了其有效的应用场景与局限所在。</p>
+          <p>谈话触及了构建高质量强化学习环境的关键，以及市面上一些低质量方案的陷阱。对于企业而言，何时应该自己训练模型，而不是仅仅调用API？Ari从创业者和业务构建者的双重角度，分享了如何最大化利用数据为模型赋能的实战技巧与策略思考。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=dL4GstJ-s-Y">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@@sama · OpenAI</span>
+              <span class="voice-tag">产品体验</span>
+            </div>
+            <p class="voice-quote">Skydive非常快，当它运行良好时，你会感觉自己像个超人。这小小的提醒着我们，技术还能变得多好。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">商业格局</span>
+            </div>
+            <p class="voice-quote">未来的护城河，将是那些AI无法以同等速度加速的事物：物理定律、用户网络效应、客户信任、海量专有数据的积累，或是基于独特反馈循环形成的深刻洞察。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Steinberger</span>
+              <span class="voice-handle">@@steipete</span>
+              <span class="voice-tag">技术跃迁</span>
+            </div>
+            <p class="voice-quote">现在Astra能原生理解音频和视频，而非依赖转录等技巧，无数用例因此变得更优、更快、更便宜。这仅仅是个开始。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Matt Turck</span>
+              <span class="voice-handle">@@mattturck</span>
+              <span class="voice-tag">行业观察</span>
+            </div>
+            <p class="voice-quote">观察到在薪酬谈判中，候选人会明确要求AI「写一封邮件，列出我应该要求的所有条件」，这导致了待遇条款的膨胀。还是资本可以随意拿捏不知情劳动力的时代更有趣啊（叹气）。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Alex Albert</span>
+              <span class="voice-handle">@@alexalbert__</span>
+              <span class="voice-tag">未来场景</span>
+            </div>
+            <p class="voice-quote">这曾是我儿时的梦想：一个AI看着你工作，像托尼·斯塔克一样指导你构建任何你想要的东西。很快，架起摄像头就能实时获得从焊接技巧到高尔夫挥杆的全方位教练，将变得稀松平常。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@@adityaag</span>
+              <span class="voice-tag">巨头批判</span>
+            </div>
+            <p class="voice-quote">我不认为苹果对其软件/操作系统/应用栈正遭受多大程度的冲击有任何概念。没错，我们继续谈论那个连语音转文字都做不好的SiriAI吧。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>用Claude创建你的专属主屏幕小组件</h2>
+      <div class="meta-line">Anthropic</div>
+      <p>Claude宣布推出一项新功能：用户可以通过自然语言描述，创建个性化的手机主屏幕小组件。无论是显示下一次会议的笔记，还是一个 pickleball 记分牌，Claude都能将其构建出来。这些小组件可以连接你指定的应用程序，并保持信息实时更新。</p>
+          <p>该功能目前已在iOS和Android平台开启测试。在Android上，你甚至可以直接在小组件中滚动浏览（如查看即将到来的会议）或键入内容（如输入购物清单并让Claude按货架分类）。</p>
+      <a class="read-more" href="https://twitter.com/claudeai/status/1877192500000000000">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 15 位建造者 · 1 篇博客<br>
+      生成于 2026-12-16 03:52
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
