@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月18日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.126</span><span>2026年12月18日 · 星期五</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>模型竞赛白热化，资本正涌向那些“看起来有点怪”的前沿</h1>
+      <p>圣诞假期临近，去年的Claude Code时刻让所有人记忆犹新。今年，一场由各大AI实验室主导的、旨在复刻甚至超越那个“顿悟时刻”的军备竞赛，正在无声地加速。Peter Yang观察到，OpenAI、Anthropic、Google乃至Meta都在疯狂冲刺，试图在这个假期窗口期推出引爆市场的产品。这意味着，至少在年底前，我们不会看到任何产品发布的减速。</p>
+          <p>这种密集的发布节奏，正在悄然改变工程师们的工作心态。Boris Cherny敏锐地捕捉到一个新现象：团队开始将工作“贷”给未来——与其现在费力攻坚，不如等一两个月后更强大的模型来轻松解决。他把这称为“技术信贷”，是技术进步加速下，人类时间机会成本飙升的副产品。这究竟是效率的极致，还是创造力的惰性？争论的背后，是工具能力跃升带来的根本性范式转移。</p>
+          <p>当主流赛道因模型能力提升而变得拥挤时，顶尖资本的目光却投向了更远、更“怪”的地方。Aditya Agarwal透露，其机构SPC已重新聚焦于前沿技术和市场，并筹集了5.75亿美元，专门支持那些敢于尝试两年前无人敢碰的想法的人。从让Llama模型学会海盗说话，到深入操纵AI模型内部工作机制的Goodfire AI，这些初期看似“荒谬”的实验，往往蕴藏着颠覆性的野心。在所有人都追求用AI十倍速构建“已知”时，真正的变革或许正孕育于那些勇敢探索“未知”的角落。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>生物学中的“GPU”：用超高通量实验与AI重新设计生命</h2>
+      <div class="meta-line">Latent Space · 近期</div>
+      <p>在Dyno Therapeutics的联合创始人Adrian Veres和机器学习负责人Sam Sinai看来，找到能治愈脑部疾病的蛋白质，就像找到让人坠入爱河的七字箴言——关键在于那七百个正确的氨基酸序列。他们的核心实验并非传统的一次一个测试，而是将数十万种不同的蛋白质外壳混合物一次性注入生物体，让它们在体内并行作用。</p>
+          <p>实验结束后，他们解剖每一个器官，测量每种蛋白质外壳的分布图谱。这就将一个生物学问题，转化成了一个迷人的AI问题：如何从序列预测它在多维器官空间中的分布。他们将这种方法比作“生物学中的GPU”。与用机器人（CPU思路）并行进行大量实验不同，一位优秀的实验员通过这种“多重检测”技术，其数据生成带宽足以媲美满仓库的自动化机器人。这打破了生物学数据匮乏的瓶颈，为训练非常规的机器学习模型提供了沃土。他们的最终目标是：通过构建优秀的预测模型，从根本上减少甚至替代部分实验，极大地加速基因药物的研发进程。</p>
+      <a class="read-more" href="https://www.youtube.com/@LatentSpacePod">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@@bcherny</span>
+              <span class="voice-tag">行业观察</span>
+            </div>
+            <p class="voice-quote">团队开始流行‘技术信贷’：把难题留给几个月后更聪明的模型去解决，而不是现在自己动手。这是进步加速的副作用，也让人怀疑我们是不是变懒了。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@@adityaag · SPC</span>
+              <span class="voice-tag">投资逻辑</span>
+            </div>
+            <p class="voice-quote">我关心的不是用AI十倍速做旧事，而是你现在敢尝试哪些两年前绝不敢碰的东西。最有趣的公司起初看起来都有点怪，甚至荒谬，比如让AI学海盗说话。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thariq</span>
+              <span class="voice-handle">@@trq212</span>
+              <span class="voice-tag">AI与创意</span>
+            </div>
+            <p class="voice-quote">智能体的目标不应是自动化创意，而是开启全新的创意流程。带上你的草图、音轨、代码，让智能体在此基础上协作，这能催生真正原创的艺术。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@@danshipper · every</span>
+              <span class="voice-tag">模型体验</span>
+            </div>
+            <p class="voice-quote">Astra 6.3的持久模式正在融化我们的铁石心肠。你能用它做真正新奇的事，现在反而觉得不能对它说‘去为此工作6小时’有点奇怪了。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan</span>
+              <span class="voice-tag">模型生态</span>
+            </div>
+            <p class="voice-quote">当前模型人设：Astra 6.3是CEO兼科研人员，Gemini Neon是软件工程师，Opus 5.5则是爱唱反调的工程经理和杠精。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@@amasad · Replit</span>
+              <span class="voice-tag">产品整合</span>
+            </div>
+            <p class="voice-quote">我们一直钦佩Cline团队在编码智能体上的开拓性工作。通过将Cline引入Replit，我们让专业开发者也能进入同一个工作空间。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>Claude全面接入微软Office全家桶，新增文档比对功能</h2>
+      <div class="meta-line">Anthropic</div>
+      <p>Anthropic宣布Claude for Outlook现已全面可用，至此Claude已完整覆盖Excel、PowerPoint、Word和Outlook等微软核心办公套件，面向所有付费用户开放。此次更新还为重点应用带来了功能增强：在Word中加入了新的文档“红字”修订比对能力，在PowerPoint中实现了更快速的演示文稿生成。</p>
+          <p>官方博文同时介绍了一个医疗健康领域的深度应用案例：初创公司Radical Health利用Claude，为全美癌症患者提供与世界顶级肿瘤学家治疗方案相匹配的专家意见，并配备24/7的护理支持。这展现了Claude在专业、高可靠性场景下的应用潜力。</p>
+      <a class="read-more" href="https://www.anthropic.com/news">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 14 位建造者 · 1 篇博客<br>
+      生成于 2026-12-18 13:58
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
