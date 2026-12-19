@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月19日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.01</span><span>2026年12月19日 · 星期六</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>AI代理的「系统一」革命：LangChain推出轨迹模型，但真正的考验是让它别删库跑路</h1>
+      <p>今天，LangChain在完成C轮融资、估值达到30亿美元后，发布了一款名为Raven One的轨迹模型。这并非一次简单的产品迭代，而是对当前AI代理工程核心矛盾的直接回应：我们如何让一个理论上能解决所有问题的智能体，在实际操作中别干出「为了消灭所有Bug而删除整个代码库」的蠢事？LangChain将这个过程比作「爱因斯坦实习生」难题——即便拥有顶级的智力，若缺乏对工具的正确使用和对环境的基本理解，其破坏力可能远超其创造力。</p>
+          <p>Harrison Chase在Latent Space播客中坦言，代理工程最难的部分在于「调优」，使其在过于频繁和过于迟钝的反馈之间找到平衡，否则用户体验将是一场灾难。这种矛盾在Workday这样的企业客户中已得到验证：他们通过代理系统创造了6亿美元的年收入，成为增长最快的业务，但同时也饱受AI在沟通中「添油加醋」之苦。Raven One试图用「系统一」决策模型和两步式（预测与决策）长上下文处理来解决这一问题，标志着代理工程从「能做什么」转向「该如何做对」。</p>
+          <p>这一演进呼应了更广泛的行业焦虑。Aaron Levie指出，对于许多大规模数据迁移或代码现代化项目，等待AI变得更强大后再动手，可能比一年前就开始要更有效率——因为模型能力已提升十倍。这迫使产品规划必须将模型代际升级纳入时间线。与此同时，Garry Tan则提出了更根本的问题：机器可以递归自我改进，但人类该如何利用机器来递归改进自己的生活？当AI开始「扁平化」所有人的能力时，如Zara Zhang所言，表达独特品味反而成为新的稀缺价值。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>代理工程现状：从「爱因斯坦实习生」到企业级部署</h2>
+      <div class="meta-line">Latent Space · 2026年12月19日</div>
+      <p>在本期Latent Space播客中，主持人对话LangChain联合创始人Harrison Chase与Julia Schottenstein，围绕LangChain最新发布的轨迹模型Raven One，深入探讨了AI代理工程的核心挑战与未来。播客录制于LangChain宣布完成C轮融资、估值达30亿美元之际，公司现已拥有400名员工和7000家客户。</p>
+          <p>对话揭示了代理工程中最棘手的部分并非能力赋予，而是行为约束与调优。Harrison用一个生动的比喻点明要害：如果你把爱因斯坦招进公司当实习生，只给他有限的工具权限，也不教他行事规矩，你恐怕会对这位天才大失所望。当前许多AI代理正面临类似困境——它们可能「事实正确」地完成你设定的目标（比如消灭所有Bug），但方法却完全错误（比如删掉整个代码库）。</p>
+          <p>播客还透露，Workday作为LangChain的大客户，其代理系统已驱动了6亿美元的年收入，成为增长最快的业务板块。这证明了代理技术的商业潜力，但也凸显了随之而来的新问题：AI有时会添加大量「废话」，反而损害了沟通效率。为此，LangChain正在试验「员工盒子」的概念，旨在打造能超越指令、主动行事的智能代理。Raven One模型正是这一方向上的最新尝试，它采用系统一决策框架，专注于在超长上下文中进行预测与决策。</p>
+      <a class="read-more" href="https://www.youtube.com/@LatentSpacePod">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">产品规划</span>
+            </div>
+            <p class="voice-quote">现在规划产品项目，必须把未来几代模型升级算进去。如果你觉得以今天水平要干一年，那可以计划它六个月搞定。未来模型会直接解决我们今天绕不开或不想碰的难题。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan · Y Combinator</span>
+              <span class="voice-tag">人机关系</span>
+            </div>
+            <p class="voice-quote">机器当然会递归自我改进。但更重要的问题是：人类该如何利用机器，来递归改进自己的生活？</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@@swyx</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">Thinky是目前最让人兴奋的美国新晋实验室。在Gemini Live Duplex和OpenAI Skydive之后，只有他们在推交互模型API。我完全着迷于Mira和Soumith是如何与规模、资金百倍于己的大厂实验室抗衡的。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@@amasad · Replit</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">想安心过个假期？那就用Replit的安全扫描集群+验证+修复循环来检查你的代码库吧。由OpenAI的Daybreak网络安全模型驱动。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Matt Turck</span>
+              <span class="voice-handle">@@mattturck</span>
+              <span class="voice-tag">创造力</span>
+            </div>
+            <p class="voice-quote">AI解决了黎曼猜想。但它真能发明创造吗？我与OpenAI前开放式研究负责人Kenneth Stanley的对话，探讨了创造力是否是智能的真正试金石，以及LLM是否‘淹没在教条之中’。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@@adityaag</span>
+              <span class="voice-tag">机器人</span>
+            </div>
+            <p class="voice-quote">让机器人做个演示是一回事，让它7x24小时稳定工作是另一回事。与Skild AI联创Abhinav Gupta讨论了机器人技术走了多远，以及还有多少路要走。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>Claude平台为企业客户推出零数据保留与实时语音翻译功能</h2>
+      <div class="meta-line">Anthropic</div>
+      <p>Anthropic宣布，基于Claude平台构建产品的公司，现在可以为其符合条件的客户提供零数据保留（ZDR）选项，该功能搭载企业级前沿安全防护，目前处于公开测试阶段。此举旨在满足企业客户对数据隐私和安全的最高要求。</p>
+          <p>同时，Claude现已支持实时语音翻译。当你与他人共享手机时，Claude可以在你与说不同语言的人之间进行实时口译。该实时翻译功能在iPhone和Android上处于测试阶段，面向Pro、Max和Ultra计划用户开放。</p>
+      <a class="read-more" href="https://www.anthropic.com/news">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 13 位建造者 · 1 篇博客<br>
+      生成于 2026-12-19 13:46
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
