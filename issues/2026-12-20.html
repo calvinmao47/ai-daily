@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月20日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.01</span><span>2026年12月20日 · 星期日</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>当AI冲击白领工作，我们该如何选择？</h1>
+      <p>岁末年初，关于AI将如何重塑工作的讨论再次升温。在硅谷，Atlassian联合创始人Mike Cannon-Brookes刚刚在Latent Space播客中，直言不讳地批评了所谓“黑暗工厂”的概念——那种以为AI能完全自动化、无需人类参与就能神奇建造技术的想法，在他看来“纯属扯淡”。他强调，真正的成就来自团队协作，而非个人英雄主义。</p>
+          <p>与此同时，多位建造者不约而同地将目光投向了即将到来的2027年。Peter Yang预测，明年全球范围的知识工作者将面临真实的岗位替代，许多白领工作可能只需要十分之一的人力就能完成。这种转变带来的不仅是效率提升，更是对既有职业路径的深刻冲击。</p>
+          <p>面对这场变革，人们似乎站在了十字路口。是拥抱可能性的荣光，还是为失去的东西愤怒？正如一位父亲观察他10岁儿子试图用AI解决P=NP问题时所言：孩子们已经知道该选哪条路——与AI协作，扩展自己的雄心，而非被它取代。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>“黑暗工厂”纯属扯淡：Atlassian CEO谈AI时代的团队协作</h2>
+      <div class="meta-line">Latent Space · 2026年12月</div>
+      <p>Atlassian联合创始人兼CEO Mike Cannon-Brookes近日做客Latent Space播客，分享了他对AI时代协作的深刻见解。他直言，那种认为AI能建立完全自动化、无需人类的“黑暗工厂”的想法是“彻底的胡扯”，每个人都会发现这行不通。</p>
+          <p>Cannon-Brookes强调，真正的突破永远来自团队而非个人。他分享了Atlassian内部的做法：用“巫师塔”比喻技术专家容易脱离实际的问题，并推动整个公司“内部试吃”AI原生工程流程。如今，他们的Teamwork Graph已连接超过2500亿个对象和关系，帮助客户将任务质量提升44%，同时减少48%的token使用。</p>
+      <a class="read-more" href="https://www.youtube.com/@LatentSpacePod">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Mike Cannon-Brookes</span>
+              <span class="voice-handle">@@mcannonbrookes · Atlassian</span>
+              <span class="voice-tag">协作哲学</span>
+            </div>
+            <p class="voice-quote">那种‘黑暗工厂’能自动建造技术的想法纯属胡扯。真正的成就来自团队，而非个人。我们就像在巫师塔里的巫师，难点在于如何让他们离开高塔，接触现实。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">就业冲击</span>
+            </div>
+            <p class="voice-quote">我对AI很乐观，但2027年全球工作岗位替代将非常真实。大多数公司的白领工作，AI都能端到端处理，可能只需要十分之一的人力。长期看这会带来更有意义的工作，短期却难免阵痛。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aditya Agarwal</span>
+              <span class="voice-handle">@@adityaag</span>
+              <span class="voice-tag">教育启示</span>
+            </div>
+            <p class="voice-quote">我10岁的儿子想用AI解决P=NP问题，因为‘那个Anthropic的人解决了黎曼猜想’。这正是我期望的：AI能与你协作，扩展你的雄心。未来几年我们都将面临选择：拥抱可能性，或为失去而愤怒。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Swyx</span>
+              <span class="voice-handle">@@swyx</span>
+              <span class="voice-tag">产品观察</span>
+            </div>
+            <p class="voice-quote">Atlassian的AI故事既新颖又永恒：上下文为王，协作仍是解决方案，人类与智能体之间的‘团队协作’是我们规划、交付最重要工作的方式。他们内部深度试吃AI原生工程流程的做法令人印象深刻。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thibault Sottiaux</span>
+              <span class="voice-handle">@@thsottiaux</span>
+              <span class="voice-tag">产品发布</span>
+            </div>
+            <p class="voice-quote">好吧，重置着陆明天太平洋时间下午4点前完成。圣诞快乐，GPT-6.3 Astra。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Josh Woodward</span>
+              <span class="voice-handle">@@joshwoodward · Google</span>
+              <span class="voice-tag">工具更新</span>
+            </div>
+            <p class="voice-quote">Gemini Helium新功能来了！我们喜欢这个模型在多步骤、多轮任务上的快速准确。现在你还可以在设置中调整Gemini的语速，从0.75倍到2倍。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>用Claude Code编织控制与臣服：艺术家Boris Acket的EINDER系列</h2>
+      <div class="meta-line">Anthropic</div>
+      <p>艺术家Boris Acket的持续系列作品EINDER，探索着控制与臣服之间的张力。在这一版本中，他使用Claude Code构建了一个3D模拟，能够在织物实际悬挂之前，就草图勾画出布料可能的运动轨迹。</p>
+          <p>这件作品展示了创造性工作者如何将AI工具融入艺术实践，不是取代创意过程，而是扩展表达的可能性边界。</p>
+      <a class="read-more" href="https://www.anthropic.com/news">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 12 位建造者 · 1 篇博客<br>
+      生成于 2026-12-20 13:43
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
