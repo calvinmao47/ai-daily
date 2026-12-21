@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月21日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.01</span><span>2026年12月21日 · 星期一</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>企业AI化鸿沟：原生团队与旧流程的20倍效率差</h1>
+      <p>当AI从聊天工具演变为能自主工作的智能体（Agent），一场深刻的生产力分化正在发生。Redpoint Ventures最新一期播客与多位建造者的讨论，共同指向一个核心矛盾：从零设计AI原生流程的团队，与在复杂旧有流程上嫁接AI的企业，其能获得的效率提升正从过去的20%差距，拉大到惊人的10-20倍。这不再是简单的工具采纳问题，而是一场关于组织DNA的重构。</p>
+          <p>Box首席执行官Aaron Levie指出，初创公司可以围绕智能体从头设计流程，最大化自动化；而大公司则受制于跨部门、权责不清的旧流程，只能对每个环节做局部加速。前者能完全捕获AI技术进步的全部红利，其效率提升呈复合增长；而后者的瓶颈往往不在模型本身，而在僵化的组织环节。这场由AI驱动的“原生鸿沟”，正成为决定未来商业格局的关键变量。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>算力市场格局：英伟达的生态棋局与“新云”崛起</h2>
+      <div class="meta-line">Redpoint AI · 2026年12月21日</div>
+      <p>在Redpoint的「Unsupervised Learning」播客中，Sail Research CEO Neil Movva与主持人深入探讨了后选举与英伟达“ scandal ”时期的算力市场动态。核心观点是：英伟达有意将相当一部分算力分配给“长尾”玩家，以维持生态健康，而非让超大规模云厂商垄断所有供给。</p>
+          <p>Neil Movva认为，英伟达玩的是五到十年的长期游戏。他们意识到，若将所有算力导向几家巨头，将扼杀创新生态。因此，策略性地将可能高达一半的算力导向了分散的中小客户，这正是近期涌现大量拥有数百至数千芯片的“新云”（Neo Cloud）公司的底层原因。此举旨在培育一个多样化的买家生态，对抗算力集中化的风险。</p>
+      <a class="read-more" href="https://www.youtube.com/@RedpointAI">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">AI原生团队与改造旧流程的企业之间，效率差距正从过去的10-20%拉大到10-20倍。设计流程时就将智能体置于核心的团队，能捕获AI进步的全部红利；而仅仅用AI加速现有环节的公司，其瓶颈往往在组织本身，难以实现指数级提升。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@@danshipper</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">用全人类知识造出强大工具，却声称只有自己能道德地使用它，同时巩固商业地位，这在道德上是破产的。唯一一致的道德立场是：对自己施加与对他人同等的怀疑与控制，或让经过验证的开发者获得同等访问权限。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@@nikunj</span>
+              <span class="voice-tag">认知</span>
+            </div>
+            <p class="voice-quote">与印度企业家的交流揭示了两大焦虑：一是对AI的普遍恐惧导致使用流于表面，应放下 ego，把AI当作能主动推进的‘主管’而非‘副驾驶’；二是家长不知如何为孩子准备AI时代，答案或许是培养孩子的好奇心，并和他们一起学习、提问。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Amjad Masad</span>
+              <span class="voice-handle">@@amasad · Replit</span>
+              <span class="voice-tag">趋势</span>
+            </div>
+            <p class="voice-quote">从字里行间看，AI即将让预训练变得显著更高效、更便宜，从而降低准入门槛。这很令人兴奋，尽管目前可能还被‘守门’。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Thariq</span>
+              <span class="voice-handle">@@trq212</span>
+              <span class="voice-tag">产品事故</span>
+            </div>
+            <p class="voice-quote">我们的‘直播模式’上线了，但发现模型本身很难输出敏感信息，所以效果可能不明显。我们或许可以在直播侧边栏做更多，但不确定该隐藏什么。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Ryo Lu</span>
+              <span class="voice-handle">@@ryolu_</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">我的屏幕保护程序‘日月潭’现在是一个开放世界多人游戏，有车、船、实时天气、配音、支线任务、电台和内置9个应用的手机——全部在浏览器里，由GPT-6.3 Astra驱动。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 12 位建造者 · 0 篇博客<br>
+      生成于 2026-12-21 14:28
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
