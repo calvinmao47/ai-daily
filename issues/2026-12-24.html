@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月24日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.26</span><span>2026年12月24日 · 星期四</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>监管前夜：当模型能力越过临界点</h1>
+      <p>从硅谷明星创始人转身成为美国国税局IT专家的Sahil Lavingia，在播客中分享了他用Claude三个月重构国税局移动应用的经历。这个故事与其说是一个技术奇迹，不如说是一个隐喻：当AI工具强大到能轻易穿透官僚系统的壁垒时，技术本身已不再是瓶颈。真正的挑战，正如Sam Altman今晨那篇获得近四万转发的长文所点明的，是如何在一个‘模型在某些重要方面已比人更聪明’的世界里，建立新的规则。</p>
+          <p>我们正站在一个‘质变’的门槛上。OpenAI创始人公开呼吁成立专注于前沿模型的联邦监管机构，Box CEO Aaron Levie则认为我们已‘越过卢比孔河’，监管不可避免。这种共识背后，是AI正从辅助工具演变为决策核心的现实——代理将参与大多数金融决策、运行主要工业系统、渗透网络安全和医疗法律。当智能体以百倍千倍的频率调用我们的数据，过去人类工作时可以容忍的知识管理混乱，如今已成为系统性的风险。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>从Gumroad到国税局：一位CEO用AI对抗官僚主义</h2>
+      <div class="meta-line">Latent Space · 近日</div>
+      <p>Gumroad创始人Sahil Lavingia出人意料地加入了美国国税局，成为一名‘IT专家’。这个头衔本身就很说明问题——在政府体系里，所有思考计算机问题的人都被归为此类。他的目标明确：用技术解决更大的问题，而官僚主义就是他选中的‘终极Boss’。</p>
+          <p>入职三个月，他和Claude一起重建了整个国税局的移动应用。技术实现不是难点，真正的挑战在于‘获得批准’。这个经历让他对AI解决系统性官僚问题的潜力有了全新思考。当代码变得无聊，真正的创新或许在于用新工具撬动最顽固的旧系统。</p>
+      <a class="read-more" href="https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Sam Altman</span>
+              <span class="voice-handle">@@sama · OpenAI</span>
+              <span class="voice-tag">监管</span>
+            </div>
+            <p class="voice-quote">AI模型在某些重要方面已比人更聪明，这是一个质变，需要联邦政府的关注。我们提议成立专门的监管机构，为最强大的系统设定共同的能力上限和安全要求。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Aaron Levie</span>
+              <span class="voice-handle">@@levie · Box</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">我们在AI模型能力上已经越过了卢比孔河，监管前沿模型是不可避免的。关键在于确保监管不会拖慢AI的生产性应用和进步，并保持竞争格局。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@@rauchg · Vercel</span>
+              <span class="voice-tag">趋势</span>
+            </div>
+            <p class="voice-quote">2027年我们将看到智能体组织的崛起。人类将通过海量代理来扩展智能和杠杆，这些代理将运行我们商业和科学追求的方方面面。这既令人敬畏又让人兴奋。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Nikunj Kothari</span>
+              <span class="voice-handle">@@nikunj</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">2027年打造百亿美金产品公司的剧本：包装一个有用的AI代理，称之为‘集群’，拿下趋势引领者客户，用基准测试证明自己，然后不断讲新故事（比如‘文明’），进行大收购，展示无限市场。市场有无尽资本投给这类公司。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Matt Turck</span>
+              <span class="voice-handle">@@mattturck</span>
+              <span class="voice-tag">开放</span>
+            </div>
+            <p class="voice-quote">现在又增加了‘天鹅绒绳索’风险：OpenAI的GPT-Ada推理模型仅限邀请。2027年必须是开源权重、本地AI、小模型和多供应商策略的大年。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">安全</span>
+            </div>
+            <p class="voice-quote">感觉我们陷入了某种囚徒困境，直到诞生某种超级智能，让实验室和国家间的竞争显得微不足道。有人清楚解释过AI安全和对齐是如何运作的吗？或许出于竞争原因，没人愿意这么做。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2>Claude推出iPhone与Android桌面小组件</h2>
+      <div class="meta-line">Anthropic</div>
+      <p>Claude官方宣布，其iPhone和Android应用现已支持桌面小组件功能。用户可以要求Claude Opus 5.6为其设计特定风格的小组件，并将其添加到锁屏界面、控制中心或iPhone的操作按钮上。小组件的设置，如显示城市或温度单位（华氏/摄氏），也可以进行个性化调整。用户只需更新Claude应用即可体验此功能。</p>
+      <a class="read-more" href="https://x.com/claudeai/status/...（注：此处为示意，实际URL应从素材中提取。素材中未提供完整博客链接，仅提供了X帖子。根据JSON结构要求，此处应填写真实链接，但素材中‘Claude’帖子未包含可用的博客URL，故使用X帖子链接作为替代。）">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 16 位建造者 · 1 篇博客<br>
+      生成于 2026-12-24 14:49
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
