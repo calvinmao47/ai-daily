@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 日报 · 2026年12月26日</title>
+<style>
+  :root{
+    --paper:#faf8f3; --ink:#1a1816; --muted:#6e6a63; --faint:#a9a39a;
+    --rule:#1a1816; --accent:#c0452f; --hair:#d9d2c6;
+    --serif:Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;background:var(--paper);color:var(--ink);}
+  body{font-family:var(--serif);line-height:1.78;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 28px 80px;}
+  a{color:inherit;}
+  .masthead{text-align:center;border-bottom:3px double var(--rule);padding-bottom:18px;}
+  .masthead .meta{display:flex;justify-content:space-between;font-family:var(--sans);
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+  .wordmark{font-size:54px;font-weight:700;letter-spacing:.04em;margin:14px 0 6px;line-height:1;}
+  .wordmark small{display:block;font-size:13px;letter-spacing:.42em;font-weight:400;
+    color:var(--muted);margin-top:12px;text-transform:uppercase;font-family:var(--sans);}
+  .tagline{font-style:italic;color:var(--muted);font-size:14px;margin-top:4px;}
+  .section-label{display:flex;align-items:center;gap:16px;margin:54px 0 22px;}
+  .section-label::before,.section-label::after{content:"";flex:1;height:1px;background:var(--hair);}
+  .section-label span{font-family:var(--sans);font-size:12px;letter-spacing:.28em;
+    text-transform:uppercase;color:var(--accent);font-weight:600;}
+  .lead{margin-top:40px;}
+  .kicker{font-family:var(--sans);font-size:12px;letter-spacing:.24em;text-transform:uppercase;
+    color:var(--accent);font-weight:700;margin-bottom:10px;}
+  .lead h1{font-size:34px;line-height:1.28;margin:0 0 22px;font-weight:700;letter-spacing:.01em;}
+  .lead p{margin:0 0 18px;text-align:justify;font-size:17px;}
+  .lead p:first-of-type::first-letter{float:left;font-size:62px;line-height:.82;
+    padding:6px 12px 0 0;font-weight:700;color:var(--accent);}
+  .article h2{font-size:24px;line-height:1.32;margin:0 0 6px;font-weight:700;}
+  .article .meta-line{font-family:var(--sans);font-size:12px;letter-spacing:.06em;
+    color:var(--faint);margin-bottom:16px;text-transform:uppercase;}
+  .article p{margin:0 0 16px;text-align:justify;font-size:16px;}
+  .read-more{font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .voices{column-count:1;}
+  .voice{padding:18px 0;border-top:1px solid var(--hair);}
+  .voice:first-child{border-top:none;}
+  .voice-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:6px;}
+  .voice-name{font-weight:700;font-size:17px;}
+  .voice-handle{font-family:var(--sans);font-size:12px;color:var(--faint);}
+  .voice-tag{margin-left:auto;font-family:var(--sans);font-size:10px;letter-spacing:.14em;
+    text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);
+    border-radius:2px;padding:1px 7px;}
+  .voice-quote{margin:0;font-size:16px;color:#2c2925;}
+  .colophon{margin-top:60px;padding-top:20px;border-top:3px double var(--rule);
+    font-family:var(--sans);font-size:12px;color:var(--muted);line-height:1.9;text-align:center;}
+  .colophon strong{color:var(--ink);font-weight:600;}
+  .nav{margin-top:14px;font-family:var(--sans);font-size:12px;letter-spacing:.06em;}
+  .nav a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:1px;}
+  .nav span{color:var(--faint);margin:0 8px;}
+  /* 往期目录 */
+  .arch{margin-top:42px;}
+  .arch-item{display:flex;gap:20px;align-items:baseline;padding:16px 0;border-top:1px solid var(--hair);}
+  .arch-item:first-child{border-top:none;}
+  .arch-date{font-family:var(--sans);font-size:12px;letter-spacing:.08em;color:var(--faint);
+    white-space:nowrap;min-width:108px;}
+  .arch-title{font-size:17px;font-weight:600;text-decoration:none;line-height:1.45;}
+  .arch-title:hover{color:var(--accent);}
+  .arch-empty{color:var(--muted);text-align:center;margin-top:30px;}
+  @media (max-width:540px){
+    .wrap{padding:36px 20px 60px;}
+    .wordmark{font-size:40px;}
+    .lead h1{font-size:27px;}
+    .lead p,.article p{text-align:left;}
+    .arch-item{flex-direction:column;gap:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="meta"><span>Vol.01</span><span>2026年12月26日 · 星期六</span></div>
+      <div class="wordmark">AI 日报<small>Builders Digest</small></div>
+      <div class="tagline">追随建造者，而非追随影响者</div>
+    </header>
+
+    <section class="lead">
+      <div class="kicker">今日主线</div>
+      <h1>AI的「1%法则」：加速少数人，成为多数人的工具</h1>
+      <p>岁末年初，关于AI未来的讨论又热了起来。一档播客里的观点颇为尖锐：未来，99%的人只会把AI当作一个‘有用的工具’，生活并不会因此发生根本性改变。真正被AI‘大规模加速’的，是那1%的人。这听起来有些反直觉，毕竟我们每天都被各种AI突破刷屏。但仔细想想，从个人电脑到智能手机，真正用它们创造出巨大价值的，始终是少数。AI正在将这个鸿沟拉得更大。</p>
+          <p>这并非悲观的论调，而是一个关于‘选择’的现实。播客嘉宾将其称为‘个体的胜利’——工具本身是中立的，但杠杆只属于主动选择并掌握它的人。当大多数人还在纠结提示词怎么写时，建造者们已经在用‘智能体集群’（agent swarm）来反思和优化自己的创业公司了。这种自我进化的能力，才是那1%加速器的核心燃料。</p>
+          <p>所以，今天的AI日报，我们不去渲染那99%的日常便利，而是聚焦于那1%的建造者如何思考、如何行动。从他们关于工具、效率、甚至是科幻小说的闲聊中，你能看到未来被塑造的痕迹。</p>
+    </section>
+
+
+    <div class="section-label"><span>本期播客</span></div>
+    <section class="article">
+      <h2>展望2027：AI将如何重塑科学、安全与个体？</h2>
+      <div class="meta-line">What's Next in AI · 近期</div>
+      <p>在这期年终对谈中，两位思考者探讨了AI未来一年的关键趋势：从网络安全、生物学到机器人科学（RSI）。但更引人深思的，是他们关于AI社会影响的讨论。</p>
+          <p>他们提出了一个‘1%法则’：绝大多数人将视AI为便利的工具，生活本质不变；而极少数深度使用者将获得指数级的能力加速。这种分化正在加剧，AI成了‘个体的胜利’，但前提是必须主动选择踏入这个赛道。讨论甚至从热巧克力棉花糖的‘延迟满足’实验，延伸到人类与AI共生的‘赛博格’未来，以及一部关于超级智能派遣不朽赛博格穿越时间收集艺术品的科幻小说，隐喻着技术带来的永恒与疯狂。</p>
+      <a class="read-more" href="https://www.youtube.com/watch?v=mWmSEsssR9Y">收听原片 ↗</a>
+    </section>
+
+    <div class="section-label"><span>建造者观点</span></div>
+    <section class="voices">
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">我最大的心得是，验证AI的工作成果并明确定义‘完成’的标准，是最重要的步骤。这能把你从无尽的提示词调试中拯救出来。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Garry Tan</span>
+              <span class="voice-handle">@@garrytan</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">给你的智能体集群一个简单提示：从1到10分为我们打分，10分是世界上最好最快的初创公司。如果不是10分，为什么？我们该如何改进？智能体集群可以通过正确的提示进行自我修复。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Boris Cherny</span>
+              <span class="voice-handle">@@bcherny</span>
+              <span class="voice-tag">金句</span>
+            </div>
+            <p class="voice-quote">创造从未如此简单。所有你一直希望存在的小东西，现在都能轻松实现了。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Guillermo Rauch</span>
+              <span class="voice-handle">@@rauchg</span>
+              <span class="voice-tag">格局</span>
+            </div>
+            <p class="voice-quote">圣诞日跑步，再次被旧金山的美震撼，也被路上自动驾驶汽车与普通汽车的比例震撼。我爱这个未来。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Peter Yang</span>
+              <span class="voice-handle">@@petergyang</span>
+              <span class="voice-tag">工具</span>
+            </div>
+            <p class="voice-quote">我的新年决心是持续迭代改进少数几个项目，而不是启动50多个生命周期短暂的一次性项目。我认为所有相信智能体潜力的人都该这么做。</p>
+          </article>
+
+          <article class="voice">
+            <div class="voice-head">
+              <span class="voice-name">Dan Shipper</span>
+              <span class="voice-handle">@@danshipper</span>
+              <span class="voice-tag">产品事故</span>
+            </div>
+            <p class="voice-quote">我呼吁立即全面暂停吐司的生产，直到我们弄清楚到底发生了什么问题。类似的情况还有很多。</p>
+          </article>
+    </section>
+
+
+    <div class="section-label"><span>官方博客</span></div>
+    <section class="article">
+      <h2></h2>
+      <div class="meta-line"></div>
+      
+      <a class="read-more" href="">阅读原文 ↗</a>
+    </section>
+
+    <footer class="colophon">
+      数据来源 · <strong>follow-builders 中央 feed</strong><br>
+      本期覆盖 1 档播客 · 9 位建造者 · 0 篇博客<br>
+      生成于 2026-12-26 14:47
+      <div class="nav"><a href="https://imhw.github.io/ai-daily/">最新一期</a><span>·</span><a href="https://imhw.github.io/ai-daily/archive.html">往期目录</a></div>
+    </footer>
+  </div>
+</body>
+</html>
